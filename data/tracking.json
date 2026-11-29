@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:19:57Z",
+ "updated": "2026-11-29T03:30:33Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 186,
+   "win": 188,
    "lose": 50,
-   "void": 6,
-   "real": 78.8,
+   "void": 7,
+   "real": 79,
    "est": 73.5
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 130,
+   "win": 132,
    "lose": 49,
    "void": 3,
-   "real": 72.6,
+   "real": 72.9,
    "est": 64.2
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 139,
-   "lose": 144,
+   "win": 142,
+   "lose": 147,
    "void": 2,
    "real": 49.1,
-   "est": 47.2
+   "est": 47.3
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 356,
-   "real": 92.4,
+   "n": 362,
+   "real": 92.5,
    "est": 91.1
   },
   {
@@ -290,6 +290,72 @@
      "matchup": "BKN @ CHA",
      "result": "lose",
      "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.765
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "void",
+     "prob": 0.67
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "lose",
+     "prob": 0.581
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.557
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "lose",
+     "prob": 0.503
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "win",
+     "prob": 0.472
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ CHI",
+     "result": "lose",
+     "prob": 0.393
     },
     {
      "name": "Partido · 2 patas",
