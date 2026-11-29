@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:00:35Z",
+ "updated": "2026-11-29T23:30:37Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 191,
-   "lose": 50,
+   "win": 201,
+   "lose": 52,
    "void": 7,
-   "real": 79.3,
-   "est": 73.5
+   "real": 79.4,
+   "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 134,
-   "lose": 49,
+   "win": 138,
+   "lose": 52,
    "void": 3,
-   "real": 73.2,
+   "real": 72.6,
    "est": 64.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 145,
-   "lose": 149,
+   "win": 155,
+   "lose": 161,
    "void": 2,
-   "real": 49.3,
+   "real": 49.1,
    "est": 47.3
   },
   {
@@ -150,9 +150,9 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 368,
+   "n": 386,
    "real": 92.7,
-   "est": 91.1
+   "est": 91.2
   },
   {
    "range": "80-85%",
@@ -162,6 +162,257 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-11-29",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAL @ MEM",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "win",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.609
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.601
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "win",
+     "prob": 0.624
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.597
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.516
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.481
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.421
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ MEM",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.766
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "BOS @ SAS",
+     "result": "lose",
+     "prob": 0.664
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.586
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.535
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "win",
+     "prob": 0.472
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "lose",
+     "prob": 0.391
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ SAS",
+     "result": "lose",
+     "prob": 0.384
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.637
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIA @ CLE",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.607
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "lose",
+     "prob": 0.524
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "lose",
+     "prob": 0.465
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.453
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.392
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ CLE",
+     "result": "win",
+     "prob": 0.373
+    }
+   ]
+  },
   {
    "day": "2026-11-28",
    "parlays": [
