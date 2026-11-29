@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:30:34Z",
+ "updated": "2026-11-29T02:00:34Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,10 +68,10 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 181,
-   "lose": 48,
-   "void": 5,
-   "real": 79,
+   "win": 183,
+   "lose": 50,
+   "void": 6,
+   "real": 78.5,
    "est": 73.5
   },
   {
@@ -86,10 +86,10 @@
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 19,
+   "win": 20,
    "lose": 7,
    "void": 0,
-   "real": 73.1,
+   "real": 74.1,
    "est": 61.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 134,
-   "lose": 135,
+   "win": 135,
+   "lose": 141,
    "void": 2,
-   "real": 49.8,
+   "real": 48.9,
    "est": 47.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 344,
-   "real": 92.4,
+   "n": 350,
+   "real": 92.3,
    "est": 91.1
   },
   {
@@ -210,6 +210,84 @@
     {
      "name": "Realista · Partido · 2 patas",
      "matchup": "ORL @ WAS",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "void",
+     "prob": 0.759
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.715
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "win",
+     "prob": 0.661
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "BKN @ CHA",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "win",
+     "prob": 0.576
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.502
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.454
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.418
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ CHA",
      "result": "lose",
      "prob": 0.394
     }
