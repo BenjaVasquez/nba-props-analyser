@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:00:36Z",
+ "updated": "2026-11-29T00:30:31Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 180,
+   "win": 181,
    "lose": 48,
    "void": 5,
-   "real": 78.9,
+   "real": 79,
    "est": 73.5
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
    "win": 128,
-   "lose": 48,
+   "lose": 49,
    "void": 3,
-   "real": 72.7,
-   "est": 64.1
+   "real": 72.3,
+   "est": 64.2
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 18,
+   "win": 19,
    "lose": 7,
    "void": 0,
-   "real": 72,
+   "real": 73.1,
    "est": 61.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 132,
-   "lose": 132,
+   "win": 134,
+   "lose": 135,
    "void": 2,
-   "real": 50,
+   "real": 49.8,
    "est": 47.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 338,
-   "real": 92.3,
+   "n": 344,
+   "real": 92.4,
    "est": 91.1
   },
   {
@@ -162,6 +162,59 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-11-28",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ WAS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ORL @ WAS",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "ORL @ WAS",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ WAS",
+     "result": "win",
+     "prob": 0.619
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ WAS",
+     "result": "lose",
+     "prob": 0.498
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ WAS",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ WAS",
+     "result": "win",
+     "prob": 0.467
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ WAS",
+     "result": "lose",
+     "prob": 0.394
+    }
+   ]
+  },
   {
    "day": "2026-11-27",
    "parlays": [
