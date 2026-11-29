@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:00:38Z",
+ "updated": "2026-11-29T03:19:57Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 183,
+   "win": 186,
    "lose": 50,
    "void": 6,
-   "real": 78.5,
+   "real": 78.8,
    "est": 73.5
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 128,
+   "win": 130,
    "lose": 49,
    "void": 3,
-   "real": 72.3,
+   "real": 72.6,
    "est": 64.2
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 135,
-   "lose": 141,
+   "win": 139,
+   "lose": 144,
    "void": 2,
-   "real": 48.9,
-   "est": 47.3
+   "real": 49.1,
+   "est": 47.2
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 350,
-   "real": 92.3,
+   "n": 356,
+   "real": 92.4,
    "est": 91.1
   },
   {
@@ -289,6 +289,78 @@
      "name": "Realista · Partido · 2 patas",
      "matchup": "BKN @ CHA",
      "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.755
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.63
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.596
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.492
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
+     "prob": 0.455
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "lose",
+     "prob": 0.399
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIL",
+     "result": "win",
      "prob": 0.394
     }
    ]
