@@ -22,13 +22,13 @@ const COLS = {
   offensiveRebounds: "oreb", defensiveRebounds: "dreb", fouls: "pf", plusMinus: "pm",
 };
 // Técnicas y flagrantes por jugador, sacadas de la jugada a jugada.
-// No se cuentan los tiros libres por técnica ni la de 3 segundos defensivos (no suma para expulsión).
+// Solo técnicas antideportivas (las que suman para expulsión): no cuenta tiros libres, 3 segundos defensivos ni flopping.
 function foulsFromPlays(plays) {
   const tech = new Map(), flag = new Map();
   for (const p of plays || []) {
     const t = p.type?.text || "";
     const ids = (p.participants || []).map((x) => String(x.athlete?.id));
-    if (/technical/i.test(t) && !/free throw|3-seconds/i.test(t)) ids.forEach((id) => tech.set(id, (tech.get(id) || 0) + 1));
+    if (/technical/i.test(t) && !/free throw|3-seconds|flopping/i.test(t)) ids.forEach((id) => tech.set(id, (tech.get(id) || 0) + 1));
     const f = t.match(/^Flagrant Foul Type (\d)/i);
     if (f && ids[0]) flag.set(ids[0], [...(flag.get(ids[0]) || []), `F${f[1]}`]);
   }
