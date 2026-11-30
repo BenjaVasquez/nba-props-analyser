@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:30:34Z",
+ "updated": "2026-11-30T03:45:58Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,10 +68,10 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 217,
-   "lose": 54,
+   "win": 220,
+   "lose": 55,
    "void": 7,
-   "real": 80.1,
+   "real": 80,
    "est": 73.3
   },
   {
@@ -86,10 +86,10 @@
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 21,
+   "win": 22,
    "lose": 7,
    "void": 0,
-   "real": 75,
+   "real": 75.9,
    "est": 61.2
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 172,
-   "lose": 176,
+   "win": 175,
+   "lose": 179,
    "void": 2,
    "real": 49.4,
    "est": 47.4
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 416,
-   "real": 93,
+   "n": 422,
+   "real": 93.1,
    "est": 91.2
   },
   {
@@ -776,6 +776,72 @@
      "matchup": "NOP @ POR",
      "result": "lose",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.753
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "lose",
+     "prob": 0.673
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "lose",
+     "prob": 0.561
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.499
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "lose",
+     "prob": 0.478
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ GSW",
+     "result": "win",
+     "prob": 0.394
     }
    ]
   },
