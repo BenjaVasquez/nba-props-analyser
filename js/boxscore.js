@@ -26,7 +26,7 @@ function teamTable(t, highlight, inPlay) {
   const lead = {};
   for (const k of ["pts", "reb", "ast"]) lead[k] = Math.max(0, ...played.map((p) => +p.s[k] || 0));
   const row = (p) => `<tr class="${highlight.has(p.id) ? "hl" : ""}${p.ejected ? " ej" : ""}">
-      <td class="bx-name" title="${esc(p.name)}${inPlay && p.oncourt ? " · en cancha" : ""}"><span class="bx-num">${inPlay && p.oncourt ? `<span class="oncourt" title="En cancha ahora"></span>` : esc(p.num ?? "")}</span>${esc(p.name)}${p.flag.map((f) => ` <span class="bx-flag" title="Falta flagrante tipo ${f.slice(1)}">${f}</span>`).join("")}${p.ejected ? ` <span class="bx-flag" title="Expulsado">EXP</span>` : ""}${p.starter && p.pos ? ` <small>· ${POS[p.pos[0]] || p.pos}</small>` : ""}${highlight.has(p.id) ? ` <span class="bx-star" title="Está en tus parlays">★</span>` : ""}</td>
+      <td class="bx-name" title="${esc(p.name)}${inPlay && p.oncourt ? " · en cancha" : ""}">${inPlay ? `<span class="bx-dot">${p.oncourt ? `<span class="oncourt" title="En cancha ahora"></span>` : ""}</span>` : ""}<span class="bx-num">${esc(p.num ?? "")}</span>${esc(p.name)}${p.flag.map((f) => ` <span class="bx-flag" title="Falta flagrante tipo ${f.slice(1)}">${f}</span>`).join("")}${p.ejected ? ` <span class="bx-flag" title="Expulsado">EXP</span>` : ""}${p.starter && p.pos ? ` <small>· ${POS[p.pos[0]] || p.pos}</small>` : ""}${highlight.has(p.id) ? ` <span class="bx-star" title="Está en tus parlays">★</span>` : ""}</td>
       ${COLS.map(([k]) => {
         if (k === "tech") return `<td class="c-tech${p.tech ? " has" : ""}">${p.tech || 0}</td>`;
         const v = p.s[k] ?? "";
