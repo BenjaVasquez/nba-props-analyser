@@ -4,9 +4,9 @@ import { TEAMS, logoHTML } from "./teams.js";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const POS = { G: "B", F: "A", C: "P" }; // base · alero · pívot
 const COLS = [["min", "MIN"], ["pts", "PTS"], ["fg", "TC"], ["tp", "3P"], ["ft", "TL"], ["reb", "REB"], ["ast", "AST"],
-  ["stl", "STL"], ["blk", "BLK"], ["tov", "P"], ["pf", "FP"], ["pm", "+/-"]];
+  ["stl", "STL"], ["blk", "BLK"], ["tov", "P"], ["pf", "FP"], ["tech", "T"], ["pm", "+/-"]];
 const TIPS = { min: "Minutos", pts: "Puntos", fg: "Tiros de campo (anotados-intentados)", tp: "Triples", ft: "Tiros libres", reb: "Rebotes",
-  ast: "Asistencias", stl: "Robos", blk: "Tapones", tov: "Pérdidas", pf: "Faltas personales", pm: "Más/menos con él en cancha" };
+  ast: "Asistencias", stl: "Robos", blk: "Tapones", tov: "Pérdidas", pf: "Faltas personales", tech: "Faltas técnicas (2 = expulsión)", pm: "Más/menos con él en cancha" };
 const REASON = { "COACH'S DECISION": "decisión técnica", "DID NOT DRESS": "no vistió", INACTIVE: "inactivo", "NOT WITH TEAM": "no está con el equipo" };
 
 const TEAM_ROWS = [
@@ -19,15 +19,16 @@ const TEAM_ROWS = [
   ["fouls", "Faltas"], ["largestLead", "Ventaja máxima"], ["leadChanges", "Cambios de líder"], ["leadPercentage", "% del tiempo arriba", "%"],
 ];
 
-function teamTable(t, highlight) {
+function teamTable(t, highlight, inPlay) {
   const played = t.players.filter((p) => !p.dnp);
   const dnp = t.players.filter((p) => p.dnp);
   // líderes del equipo en PTS, REB y AST
   const lead = {};
   for (const k of ["pts", "reb", "ast"]) lead[k] = Math.max(0, ...played.map((p) => +p.s[k] || 0));
   const row = (p) => `<tr class="${highlight.has(p.id) ? "hl" : ""}${p.ejected ? " ej" : ""}">
-      <td class="bx-name" title="${esc(p.name)}"><span class="bx-num">${esc(p.num ?? "")}</span>${esc(p.name)}${p.starter && p.pos ? ` <small>· ${POS[p.pos[0]] || p.pos}</small>` : ""}${highlight.has(p.id) ? ` <span class="bx-star" title="Está en tus parlays">★</span>` : ""}</td>
+      <td class="bx-name" title="${esc(p.name)}${inPlay && p.oncourt ? " · en cancha" : ""}"><span class="bx-num">${inPlay && p.oncourt ? `<span class="oncourt" title="En cancha ahora"></span>` : esc(p.num ?? "")}</span>${esc(p.name)}${p.flag.map((f) => ` <span class="bx-flag" title="Falta flagrante tipo ${f.slice(1)}">${f}</span>`).join("")}${p.ejected ? ` <span class="bx-flag" title="Expulsado">EXP</span>` : ""}${p.starter && p.pos ? ` <small>· ${POS[p.pos[0]] || p.pos}</small>` : ""}${highlight.has(p.id) ? ` <span class="bx-star" title="Está en tus parlays">★</span>` : ""}</td>
       ${COLS.map(([k]) => {
+        if (k === "tech") return `<td class="c-tech${p.tech ? " has" : ""}">${p.tech || 0}</td>`;
         const v = p.s[k] ?? "";
         const top = lead[k] && +v === lead[k] ? " top" : "";
         const pm = k === "pm" ? (String(v).startsWith("+") ? " pos" : String(v).startsWith("-") ? " neg" : "") : "";
@@ -42,7 +43,7 @@ function teamTable(t, highlight) {
       ${dnp.map((p) => `<tr class="bx-dnp"><td class="bx-name"><span class="bx-num">${esc(p.num ?? "")}</span>${esc(p.name)}</td>
         <td colspan="${COLS.length}">No jugó${p.reason ? ` · ${esc(REASON[p.reason] || p.reason.toLowerCase())}` : ""}</td></tr>`).join("")}
     </tbody>
-    <tfoot><tr><td class="bx-name">Totales</td>${COLS.map(([k]) => `<td>${k === "min" || k === "pm" ? "" : esc(t.totals[k] ?? "")}</td>`).join("")}</tr></tfoot>
+    <tfoot><tr><td class="bx-name">Totales</td>${COLS.map(([k]) => `<td>${k === "min" || k === "pm" ? "" : k === "tech" ? played.reduce((a, p) => a + p.tech, 0) : esc(t.totals[k] ?? "")}</td>`).join("")}</tr></tfoot>
   </table></div>`;
 }
 
@@ -72,10 +73,10 @@ export function boxScoreHTML(full, game, { tab = "away", highlight = new Set(), 
   const home = full.teams.find((t) => t.abbr === game.home) || full.teams[1];
   if (!away || !home) return `<div class="card bxcard">${head}<div class="muted">Box score no disponible todavía.</div></div>`;
   const tabs = [["away", TEAMS[away.abbr]?.short || away.abbr], ["home", TEAMS[home.abbr]?.short || home.abbr], ["stats", "Estadísticas"]];
-  const body = tab === "stats" ? statsTable(away, home) : teamTable(tab === "home" ? home : away, highlight);
+  const body = tab === "stats" ? statsTable(away, home) : teamTable(tab === "home" ? home : away, highlight, full.inPlay);
   return `<div class="card bxcard">${head}
     <div class="bx-tabs">${tabs.map(([k, l]) => `<button type="button" data-boxtab="${k}" class="${tab === k ? "on" : ""}">${k !== "stats" ? logoHTML(k === "home" ? home.abbr : away.abbr, 18) : ""}${esc(l)}</button>`).join("")}</div>
     ${body}
-    <p class="note">TC = tiros de campo · 3P = triples · TL = tiros libres · P = pérdidas · FP = faltas personales · A/B/P = alero/base/pívot (titulares) · ★ = jugador en tus parlays.</p>
+    <p class="note">${full.inPlay ? `<span class="oncourt"></span> = en cancha ahora · ` : ""}TC = tiros de campo · 3P = triples · TL = tiros libres · P = pérdidas · FP = faltas personales · T = faltas técnicas (2 = expulsión) · F1/F2 = flagrante · A/B/P = alero/base/pívot (titulares) · ★ = jugador en tus parlays.</p>
   </div>`;
 }

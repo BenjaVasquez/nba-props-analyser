@@ -21,7 +21,22 @@ const COLS = {
   "freeThrowsMade-freeThrowsAttempted": "ft", rebounds: "reb", assists: "ast", turnovers: "tov", steals: "stl", blocks: "blk",
   offensiveRebounds: "oreb", defensiveRebounds: "dreb", fouls: "pf", plusMinus: "pm",
 };
+// Técnicas y flagrantes por jugador, sacadas de la jugada a jugada.
+// No se cuentan los tiros libres por técnica ni la de 3 segundos defensivos (no suma para expulsión).
+function foulsFromPlays(plays) {
+  const tech = new Map(), flag = new Map();
+  for (const p of plays || []) {
+    const t = p.type?.text || "";
+    const ids = (p.participants || []).map((x) => String(x.athlete?.id));
+    if (/technical/i.test(t) && !/free throw|3-seconds/i.test(t)) ids.forEach((id) => tech.set(id, (tech.get(id) || 0) + 1));
+    const f = t.match(/^Flagrant Foul Type (\d)/i);
+    if (f && ids[0]) flag.set(ids[0], [...(flag.get(ids[0]) || []), `F${f[1]}`]);
+  }
+  return { tech, flag };
+}
+
 function parseFull(summary) {
+  const { tech, flag } = foulsFromPlays(summary?.plays);
   const stats = new Map();
   for (const t of summary?.boxscore?.teams || []) {
     stats.set(abbr(t.team), Object.fromEntries((t.statistics || []).map((x) => [x.name, x.displayValue])));
@@ -37,13 +52,16 @@ function parseFull(summary) {
         id: String(a.athlete?.id), name: a.athlete?.displayName, short: a.athlete?.shortName,
         num: a.athlete?.jersey, pos: a.athlete?.position?.abbreviation, starter: !!a.starter,
         dnp: !!a.didNotPlay || !(a.stats || []).length, reason: a.reason, ejected: !!a.ejected, s: row(a.stats),
+        oncourt: !!a.active, tech: tech.get(String(a.athlete?.id)) || 0, flag: flag.get(String(a.athlete?.id)) || [],
       })),
       totals: row(st.totals), stats: stats.get(ab) || {},
     };
   });
   const comp = summary?.header?.competitions?.[0];
   const home = comp?.competitors?.find((c) => c.homeAway === "home");
-  return { teams, homeAbbr: home ? abbr(home.team) : null, detail: comp?.status?.type?.shortDetail || "", at: Date.now() };
+  const inPlay = comp?.status?.type?.state === "in";
+  const court = new Set(inPlay ? teams.flatMap((t) => t.players.filter((p) => p.oncourt).map((p) => p.id)) : []);
+  return { teams, homeAbbr: home ? abbr(home.team) : null, detail: comp?.status?.type?.shortDetail || "", inPlay, court, at: Date.now() };
 }
 
 // Trae (o reutiliza) el box score de un partido. Los finales se guardan para toda la sesión.
@@ -172,6 +190,13 @@ export function startLive({ getGames, getWatched, onUpdate }) {
 }
 
 // Valor en vivo de una prop para un jugador (o null si no hay datos)
+// ¿Está en cancha ahora? (solo con el partido en juego y su box score cargado)
+export function onCourt(gameId, playerId) {
+  const g = live.games.get(gameId);
+  return !!(g && g.state === "in" && live.full.get(g.espnId)?.court?.has(String(playerId)));
+}
+export const courtDot = (on) => (on ? `<span class="oncourt" title="En cancha ahora"></span>` : "");
+
 export function liveStat(gameId, playerId, get) {
   const g = live.games.get(gameId);
   const s = g && live.box.get(g.espnId)?.get(String(playerId));

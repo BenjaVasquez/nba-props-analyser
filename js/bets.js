@@ -8,7 +8,7 @@ import { STATS } from "./propchart.js";
 import { TEAMS, logoHTML } from "./teams.js";
 import { injuryFor } from "./players.js";
 import { playerContext, statModel, legProb, legWon, legText, corrFactor, buildCandidates, generateParlays, winProbability, winLegs, needFor } from "./engine.js";
-import { live, liveStat } from "./live.js";
+import { live, liveStat, onCourt, courtDot } from "./live.js";
 import { findParlay, findLeg, legStatus, pc, odds, shortName, LEVELS } from "./parlayview.js";
 
 const KEY = "nba-bets-v1";
@@ -121,7 +121,7 @@ function betCard(b, ctx, { compact = false } = {}) {
     const pct = l.now.v != null && l.side === "over" ? Math.min(100, Math.round((l.now.v / needFor(l.line)) * 100)) : 0;
     const g = ctx.byId(l.gameId);
     return `<div class="bl ${st?.cls || ""}">
-      <div class="bl-top"><span class="bl-name">${esc(legName(l))} <small>${l.team} ${l.isHome ? "vs" : "@"} ${l.opp}</small></span>
+      <div class="bl-top"><span class="bl-name">${l.kind === "ml" ? "" : courtDot(onCourt(l.gameId, l.pid))}${esc(legName(l))} <small>${l.team} ${l.isHome ? "vs" : "@"} ${l.opp}</small></span>
         <span class="bl-line">${legText(l)}</span><span class="bl-p">${pc(l.prob)}</span>
         ${st ? `<span class="rs ${st.cls}" title="${esc(st.title)}">${esc(st.txt)}</span>` : `<span class="bl-time">${g ? ctx.timeFmt(g) : ""}</span>`}</div>
       ${l.side === "over" && l.now.state !== "pre" ? `<div class="bl-bar"><i style="width:${pct}%"></i></div>` : ""}
