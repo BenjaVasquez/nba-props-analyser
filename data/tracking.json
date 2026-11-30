@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:26:50Z",
+ "updated": "2026-11-30T01:30:32Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 207,
+   "win": 210,
    "lose": 53,
    "void": 7,
-   "real": 79.6,
+   "real": 79.8,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 142,
+   "win": 143,
    "lose": 52,
    "void": 3,
-   "real": 73.2,
+   "real": 73.3,
    "est": 64.2
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 20,
+   "win": 21,
    "lose": 7,
    "void": 0,
-   "real": 74.1,
+   "real": 75,
    "est": 61.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 164,
-   "lose": 163,
+   "win": 167,
+   "lose": 167,
    "void": 2,
-   "real": 50.2,
+   "real": 50,
    "est": 47.4
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 398,
-   "real": 93,
+   "n": 404,
+   "real": 93.1,
    "est": 91.2
   },
   {
@@ -548,6 +548,78 @@
      "matchup": "ATL @ NYK",
      "result": "lose",
      "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.748
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.651
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "lose",
+     "prob": 0.592
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.531
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "win",
+     "prob": 0.46
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ TOR",
+     "result": "lose",
+     "prob": 0.387
     }
    ]
   },
