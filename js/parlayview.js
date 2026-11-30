@@ -4,7 +4,7 @@
 import { STATS } from "./propchart.js";
 import { avatarHTML } from "./players.js";
 import { buildCandidates, generateParlays, combine, legText, legWon, needFor } from "./engine.js";
-import { live, liveStat } from "./live.js";
+import { live, liveStat, onCourt, courtDot } from "./live.js";
 
 // maxPerPlayer: 1 → cada jugador aparece en un solo parlay de la lista (no se repiten patas)
 export const GAME_OPTS = { count: 15, minLegs: 2, maxLegs: 4, oddsMin: 1.3, oddsMax: 1.8, maxLegProb: 0.93, maxPerPlayer: 1 };
@@ -101,7 +101,7 @@ function resultTag(l) {
 function legRow(l) {
   return `<button type="button" class="leg" data-leg="${esc(l.id)}" title="Abrir el gráfico de ${esc(l.player.name)}">
     ${avatarHTML(l.player, 28)}
-    <span class="lg-main"><span class="lg-name">${esc(shortName(l.player.name))} <small>${l.team}${l.showOpp ? ` ${l.isHome ? "vs" : "@"} ${l.opp}` : ""}</small></span>
+    <span class="lg-main"><span class="lg-name">${courtDot(onCourt(l.gameId, l.player.id))}${esc(shortName(l.player.name))} <small>${l.team}${l.showOpp ? ` ${l.isHome ? "vs" : "@"} ${l.opp}` : ""}</small></span>
       <span class="lg-freq">Prom. ${dec1(l.avg)} · Proy. ${dec1(l.proj)} · Temp ${frac(l.season)} · L10 ${frac(l.l10)}</span></span>
     <span class="lg-line">${legLabel(l)}</span>
     <span class="lg-prob">${pc(l.prob)}</span>${resultTag(l)}
