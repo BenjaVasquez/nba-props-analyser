@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:30:35Z",
+ "updated": "2026-12-01T03:00:49Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 228,
+   "win": 232,
    "lose": 56,
    "void": 7,
-   "real": 80.3,
+   "real": 80.6,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
    "win": 149,
-   "lose": 53,
+   "lose": 54,
    "void": 3,
-   "real": 73.8,
-   "est": 64.2
+   "real": 73.4,
+   "est": 64.1
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 22,
+   "win": 23,
    "lose": 7,
    "void": 0,
-   "real": 75.9,
+   "real": 76.7,
    "est": 61.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 182,
-   "lose": 186,
+   "win": 189,
+   "lose": 187,
    "void": 3,
-   "real": 49.5,
+   "real": 50.3,
    "est": 47.4
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 440,
+   "n": 446,
    "real": 93,
    "est": 91.2
   },
@@ -278,6 +278,90 @@
      "matchup": "DEN @ DET",
      "result": "win",
      "prob": 0.452
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.764
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ BKN",
+     "result": "lose",
+     "prob": 0.557
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.513
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.428
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ BKN",
+     "result": "win",
+     "prob": 0.375
     }
    ]
   },
