@@ -1,4 +1,4 @@
-{"season":"2026-27","updated":"2026-12-01T03:00:22Z","games":[
+{"season":"2026-27","updated":"2026-12-01T03:30:20Z","games":[
 {"id":1,"round":1,"date":"2026-10-20T19:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"BOS","hs":121,"as":113,"espn_id":"401909088"},
 {"id":2,"round":1,"date":"2026-10-20T23:00:00Z","venue":"Madison Square Garden","home":"NYK","away":"PHI","hs":100,"as":106,"espn_id":"401909089"},
 {"id":3,"round":1,"date":"2026-10-21T01:30:00Z","venue":"Frost Bank Center","home":"SAS","away":"OKC","hs":104,"as":116,"espn_id":"401909090"},
@@ -298,9 +298,9 @@
 {"id":297,"round":7,"date":"2026-12-01T00:00:00Z","venue":"Spectrum Center","home":"CHA","away":"WAS","hs":115,"as":103,"espn_id":"401910061"},
 {"id":298,"round":7,"date":"2026-12-01T00:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"DEN","hs":112,"as":99,"espn_id":"401910062"},
 {"id":299,"round":7,"date":"2026-12-01T00:30:00Z","venue":"Barclays Center","home":"BKN","away":"OKC","hs":101,"as":109,"espn_id":"401910063"},
-{"id":300,"round":7,"date":"2026-12-01T00:30:00Z","venue":"Toyota Center","home":"HOU","away":"LAL","hs":null,"as":null,"espn_id":"401910064"},
-{"id":301,"round":7,"date":"2026-12-01T01:00:00Z","venue":"American Airlines Center","home":"DAL","away":"BOS","hs":null,"as":null,"espn_id":"401910065"},
-{"id":302,"round":7,"date":"2026-12-01T01:00:00Z","venue":"Fiserv Forum","home":"MIL","away":"SAS","hs":null,"as":null,"espn_id":"401910066"},
+{"id":300,"round":7,"date":"2026-12-01T00:30:00Z","venue":"Toyota Center","home":"HOU","away":"LAL","hs":110,"as":105,"espn_id":"401910064"},
+{"id":301,"round":7,"date":"2026-12-01T01:00:00Z","venue":"American Airlines Center","home":"DAL","away":"BOS","hs":101,"as":125,"espn_id":"401910065"},
+{"id":302,"round":7,"date":"2026-12-01T01:00:00Z","venue":"Fiserv Forum","home":"MIL","away":"SAS","hs":132,"as":125,"espn_id":"401910066"},
 {"id":303,"round":7,"date":"2026-12-01T03:00:00Z","venue":"Golden 1 Center","home":"SAC","away":"NOP","hs":null,"as":null,"espn_id":"401910067"},
 {"id":304,"round":7,"date":"2026-12-02T00:00:00Z","venue":"Rocket Arena","home":"CLE","away":"IND","hs":null,"as":null},
 {"id":305,"round":7,"date":"2026-12-02T00:00:00Z","venue":"Xfinity Mobile Arena","home":"PHI","away":"MEM","hs":null,"as":null},
