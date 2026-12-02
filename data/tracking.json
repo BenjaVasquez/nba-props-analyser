@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:00:35Z",
+ "updated": "2026-12-02T03:30:32Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 245,
+   "win": 249,
    "lose": 61,
    "void": 7,
-   "real": 80.1,
+   "real": 80.3,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 156,
+   "win": 158,
    "lose": 55,
    "void": 3,
-   "real": 73.9,
+   "real": 74.2,
    "est": 64.1
   },
   {
@@ -113,20 +113,20 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 203,
-   "lose": 210,
+   "win": 205,
+   "lose": 213,
    "void": 3,
-   "real": 49.2,
+   "real": 49,
    "est": 47.4
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
-   "win": 3,
+   "win": 4,
    "lose": 7,
    "void": 0,
-   "real": 30,
-   "est": 38.1
+   "real": 36.4,
+   "est": 38.3
   },
   {
    "name": "Realista · Día · 2 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 482,
-   "real": 92.7,
+   "n": 488,
+   "real": 92.8,
    "est": 91.2
   },
   {
@@ -312,6 +312,78 @@
     {
      "name": "Realista · Partido · 2 patas",
      "matchup": "MEM @ PHI",
+     "result": "lose",
+     "prob": 0.391
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.765
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.702
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.62
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "lose",
+     "prob": 0.523
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.456
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "ATL @ MIA",
+     "result": "win",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ATL @ MIA",
      "result": "lose",
      "prob": 0.391
     }
