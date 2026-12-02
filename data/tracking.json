@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:00:33Z",
+ "updated": "2026-12-02T04:30:31Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 251,
-   "lose": 62,
+   "win": 257,
+   "lose": 64,
    "void": 7,
-   "real": 80.2,
+   "real": 80.1,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 159,
-   "lose": 56,
+   "win": 160,
+   "lose": 58,
    "void": 3,
-   "real": 74,
+   "real": 73.4,
    "est": 64.2
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 25,
+   "win": 26,
    "lose": 8,
    "void": 0,
-   "real": 75.8,
+   "real": 76.5,
    "est": 61.2
   },
   {
@@ -113,20 +113,20 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 208,
-   "lose": 215,
+   "win": 212,
+   "lose": 222,
    "void": 3,
-   "real": 49.2,
+   "real": 48.8,
    "est": 47.4
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
-   "win": 5,
-   "lose": 7,
+   "win": 6,
+   "lose": 8,
    "void": 0,
-   "real": 41.7,
-   "est": 38.3
+   "real": 42.9,
+   "est": 38.1
   },
   {
    "name": "Realista · Día · 2 patas",
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 494,
+   "n": 506,
    "real": 92.5,
    "est": 91.2
   },
@@ -452,6 +452,156 @@
      "matchup": "NYK @ CHI",
      "result": "win",
      "prob": 0.38
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.765
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "TOR @ HOU",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "lose",
+     "prob": 0.662
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.634
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.586
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "lose",
+     "prob": 0.481
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.427
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ HOU",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.754
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "win",
+     "prob": 0.746
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "win",
+     "prob": 0.671
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "LAC @ PHX",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.581
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "win",
+     "prob": 0.531
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.452
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "LAC @ PHX",
+     "result": "lose",
+     "prob": 0.335
     }
    ]
   },
