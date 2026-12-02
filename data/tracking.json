@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:30:32Z",
+ "updated": "2026-12-02T04:00:33Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,20 +68,20 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 249,
-   "lose": 61,
+   "win": 251,
+   "lose": 62,
    "void": 7,
-   "real": 80.3,
+   "real": 80.2,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 158,
-   "lose": 55,
+   "win": 159,
+   "lose": 56,
    "void": 3,
-   "real": 74.2,
-   "est": 64.1
+   "real": 74,
+   "est": 64.2
   },
   {
    "name": "Partido · 4 patas",
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 205,
-   "lose": 213,
+   "win": 208,
+   "lose": 215,
    "void": 3,
-   "real": 49,
+   "real": 49.2,
    "est": 47.4
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
-   "win": 4,
+   "win": 5,
    "lose": 7,
    "void": 0,
-   "real": 36.4,
+   "real": 41.7,
    "est": 38.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 488,
-   "real": 92.8,
+   "n": 494,
+   "real": 92.5,
    "est": 91.2
   },
   {
@@ -386,6 +386,72 @@
      "matchup": "ATL @ MIA",
      "result": "lose",
      "prob": 0.391
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.754
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "lose",
+     "prob": 0.739
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ CHI",
+     "result": "lose",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.619
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "lose",
+     "prob": 0.485
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "lose",
+     "prob": 0.448
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.389
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CHI",
+     "result": "win",
+     "prob": 0.38
     }
    ]
   },
