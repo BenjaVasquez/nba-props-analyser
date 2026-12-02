@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:30:32Z",
+ "updated": "2026-12-02T06:00:40Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 257,
+   "win": 259,
    "lose": 64,
-   "void": 7,
-   "real": 80.1,
+   "void": 8,
+   "real": 80.2,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 160,
-   "lose": 58,
+   "win": 161,
+   "lose": 59,
    "void": 3,
-   "real": 73.4,
+   "real": 73.2,
    "est": 64.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 212,
-   "lose": 222,
-   "void": 3,
-   "real": 48.8,
+   "win": 216,
+   "lose": 224,
+   "void": 4,
+   "real": 49.1,
    "est": 47.4
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 506,
-   "real": 92.5,
+   "n": 512,
+   "real": 92.4,
    "est": 91.2
   },
   {
@@ -602,6 +602,78 @@
      "matchup": "LAC @ PHX",
      "result": "lose",
      "prob": 0.335
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ GSW",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "void",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.55
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.511
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.473
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "win",
+     "prob": 0.443
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ GSW",
+     "result": "void",
+     "prob": 0.394
     }
    ]
   },
