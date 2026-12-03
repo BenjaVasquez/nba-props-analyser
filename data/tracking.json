@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:00:40Z",
+ "updated": "2026-12-03T04:30:45Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 277,
+   "win": 279,
    "lose": 72,
    "void": 8,
-   "real": 79.4,
+   "real": 79.5,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 170,
+   "win": 171,
    "lose": 65,
    "void": 3,
-   "real": 72.3,
+   "real": 72.5,
    "est": 64.2
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 28,
+   "win": 29,
    "lose": 8,
    "void": 0,
-   "real": 77.8,
+   "real": 78.4,
    "est": 61.2
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 243,
-   "lose": 251,
+   "win": 246,
+   "lose": 254,
    "void": 5,
    "real": 49.2,
    "est": 47.4
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 560,
+   "n": 566,
    "real": 92.9,
    "est": 91.2
   },
@@ -692,6 +692,66 @@
      "matchup": "BKN @ OKC",
      "result": "lose",
      "prob": 0.385
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.697
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.598
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.519
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "lose",
+     "prob": 0.471
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ PHX",
+     "result": "win",
+     "prob": 0.39
     }
    ]
   },
