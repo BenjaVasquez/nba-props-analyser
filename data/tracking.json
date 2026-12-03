@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:00:36Z",
+ "updated": "2026-12-03T02:30:36Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 262,
+   "win": 264,
    "lose": 66,
    "void": 8,
-   "real": 79.9,
+   "real": 80,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 161,
-   "lose": 59,
+   "win": 162,
+   "lose": 60,
    "void": 3,
-   "real": 73.2,
+   "real": 73,
    "est": 64.2
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 218,
-   "lose": 227,
+   "win": 221,
+   "lose": 229,
    "void": 4,
-   "real": 49,
-   "est": 47.4
+   "real": 49.1,
+   "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 518,
-   "real": 92.5,
+   "n": 524,
+   "real": 92.4,
    "est": 91.2
   },
   {
@@ -162,6 +162,65 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-02",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "win",
+     "prob": 0.763
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ PHI",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ PHI",
+     "result": "lose",
+     "prob": 0.61
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "win",
+     "prob": 0.588
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "lose",
+     "prob": 0.542
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "win",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ PHI",
+     "result": "lose",
+     "prob": 0.382
+    }
+   ]
+  },
   {
    "day": "2026-12-01",
    "parlays": [
