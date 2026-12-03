@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:00:49Z",
+ "updated": "2026-12-03T03:30:38Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 268,
+   "win": 270,
    "lose": 68,
    "void": 8,
-   "real": 79.8,
+   "real": 79.9,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 166,
-   "lose": 61,
+   "win": 167,
+   "lose": 62,
    "void": 3,
-   "real": 73.1,
+   "real": 72.9,
    "est": 64.2
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 230,
-   "lose": 235,
+   "win": 233,
+   "lose": 238,
    "void": 4,
    "real": 49.5,
-   "est": 47.5
+   "est": 47.4
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 536,
-   "real": 92.5,
+   "n": 542,
+   "real": 92.6,
    "est": 91.2
   },
   {
@@ -374,6 +374,66 @@
      "matchup": "CHA @ BOS",
      "result": "win",
      "prob": 0.389
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "win",
+     "prob": 0.766
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "win",
+     "prob": 0.758
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ MIL",
+     "result": "lose",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ MIL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "lose",
+     "prob": 0.581
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "win",
+     "prob": 0.474
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "win",
+     "prob": 0.464
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "lose",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ MIL",
+     "result": "lose",
+     "prob": 0.391
     }
    ]
   },
