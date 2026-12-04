@@ -1,4 +1,4 @@
-{"season":"2026-27","updated":"2026-12-04T03:30:19Z","games":[
+{"season":"2026-27","updated":"2026-12-04T04:00:35Z","games":[
 {"id":1,"round":1,"date":"2026-10-20T19:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"BOS","hs":121,"as":113,"espn_id":"401909088"},
 {"id":2,"round":1,"date":"2026-10-20T23:00:00Z","venue":"Madison Square Garden","home":"NYK","away":"PHI","hs":100,"as":106,"espn_id":"401909089"},
 {"id":3,"round":1,"date":"2026-10-21T01:30:00Z","venue":"Frost Bank Center","home":"SAS","away":"OKC","hs":104,"as":116,"espn_id":"401909090"},
@@ -321,7 +321,7 @@
 {"id":320,"round":7,"date":"2026-12-03T03:30:00Z","venue":"Intuit Dome","home":"LAC","away":"MIN","hs":122,"as":124,"espn_id":"401910084"},
 {"id":321,"round":7,"date":"2026-12-04T00:00:00Z","venue":"State Farm Arena","home":"ATL","away":"IND","hs":null,"as":null},
 {"id":322,"round":7,"date":"2026-12-04T00:30:00Z","venue":"Kaseya Center","home":"MIA","away":"WAS","hs":125,"as":121,"espn_id":"401910086"},
-{"id":323,"round":7,"date":"2026-12-04T01:00:00Z","venue":"United Center","home":"CHI","away":"CLE","hs":null,"as":null,"espn_id":"401910087"},
+{"id":323,"round":7,"date":"2026-12-04T01:00:00Z","venue":"United Center","home":"CHI","away":"CLE","hs":104,"as":116,"espn_id":"401910087"},
 {"id":324,"round":7,"date":"2026-12-04T01:00:00Z","venue":"Frost Bank Center","home":"SAS","away":"TOR","hs":null,"as":null},
 {"id":325,"round":7,"date":"2026-12-04T03:00:00Z","venue":"Moda Center","home":"POR","away":"UTA","hs":null,"as":null,"espn_id":"401910089"},
 {"id":326,"round":7,"date":"2026-12-04T05:00:00Z","venue":"TBA","home":"TBD","away":"TBD","hs":null,"as":null},

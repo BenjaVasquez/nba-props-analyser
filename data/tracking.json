@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:30:31Z",
+ "updated": "2026-12-04T04:00:45Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 284,
-   "lose": 72,
+   "win": 287,
+   "lose": 73,
    "void": 8,
-   "real": 79.8,
+   "real": 79.7,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 174,
+   "win": 176,
    "lose": 66,
    "void": 3,
-   "real": 72.5,
+   "real": 72.7,
    "est": 64.2
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 251,
-   "lose": 261,
+   "win": 255,
+   "lose": 265,
    "void": 5,
    "real": 49,
    "est": 47.4
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 578,
-   "real": 92.9,
+   "n": 584,
+   "real": 93,
    "est": 91.2
   },
   {
@@ -236,6 +236,90 @@
      "matchup": "WAS @ MIA",
      "result": "lose",
      "prob": 0.361
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.603
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.596
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.527
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "lose",
+     "prob": 0.492
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.432
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "win",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ CHI",
+     "result": "lose",
+     "prob": 0.392
     }
    ]
   },
