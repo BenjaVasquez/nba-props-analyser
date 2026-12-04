@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:00:52Z",
+ "updated": "2026-12-04T05:30:37Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 287,
+   "win": 289,
    "lose": 73,
-   "void": 8,
-   "real": 79.7,
+   "void": 9,
+   "real": 79.8,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 176,
-   "lose": 66,
+   "win": 177,
+   "lose": 67,
    "void": 3,
-   "real": 72.7,
+   "real": 72.5,
    "est": 64.2
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 255,
-   "lose": 265,
+   "win": 257,
+   "lose": 268,
    "void": 5,
    "real": 49,
    "est": 47.4
@@ -123,10 +123,10 @@
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 7,
-   "lose": 9,
+   "lose": 10,
    "void": 0,
-   "real": 43.8,
-   "est": 37.9
+   "real": 41.2,
+   "est": 38
   },
   {
    "name": "Realista · Día · 2 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 584,
-   "real": 93,
+   "n": 590,
+   "real": 93.1,
    "est": 91.2
   },
   {
@@ -320,6 +320,72 @@
      "matchup": "CLE @ CHI",
      "result": "lose",
      "prob": 0.392
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "win",
+     "prob": 0.755
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ POR",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "void",
+     "prob": 0.651
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ POR",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "win",
+     "prob": 0.583
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "lose",
+     "prob": 0.505
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "lose",
+     "prob": 0.45
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "UTA @ POR",
+     "result": "lose",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ POR",
+     "result": "lose",
+     "prob": 0.387
     }
    ]
   },
