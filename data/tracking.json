@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:30:29Z",
+ "updated": "2026-12-13T05:00:35Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 299,
-   "lose": 79,
+   "win": 303,
+   "lose": 81,
    "void": 9,
-   "real": 79.1,
+   "real": 78.9,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 182,
-   "lose": 68,
+   "win": 186,
+   "lose": 69,
    "void": 4,
-   "real": 72.8,
+   "real": 72.9,
    "est": 64.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 266,
-   "lose": 290,
+   "win": 271,
+   "lose": 299,
    "void": 5,
-   "real": 47.8,
+   "real": 47.5,
    "est": 47.4
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 620,
-   "real": 93.2,
+   "n": 632,
+   "real": 93.4,
    "est": 91.2
   },
   {
@@ -512,6 +512,156 @@
      "matchup": "NYK @ MIA",
      "result": "win",
      "prob": 0.395
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.708
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.656
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIN @ PHX",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.574
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.542
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.481
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "lose",
+     "prob": 0.46
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ PHX",
+     "result": "win",
+     "prob": 0.384
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "lose",
+     "prob": 0.586
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.503
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "lose",
+     "prob": 0.481
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.475
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "lose",
+     "prob": 0.467
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ UTA",
+     "result": "lose",
+     "prob": 0.388
     }
    ]
   },
