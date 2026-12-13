@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:30:31Z",
+ "updated": "2026-12-13T02:57:50Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,10 +68,10 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 291,
-   "lose": 73,
+   "win": 292,
+   "lose": 76,
    "void": 9,
-   "real": 79.9,
+   "real": 79.3,
    "est": 73.2
   },
   {
@@ -86,10 +86,10 @@
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 29,
+   "win": 30,
    "lose": 8,
    "void": 0,
-   "real": 78.4,
+   "real": 78.9,
    "est": 61.2
   },
   {
@@ -114,9 +114,9 @@
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
    "win": 259,
-   "lose": 273,
+   "lose": 280,
    "void": 5,
-   "real": 48.7,
+   "real": 48.1,
    "est": 47.4
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 596,
-   "real": 93.1,
+   "n": 602,
+   "real": 93.2,
    "est": 91.2
   },
   {
@@ -230,6 +230,78 @@
      "matchup": "MIL @ MEM",
      "result": "win",
      "prob": 0.383
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.673
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "CHA @ WAS",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.599
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.554
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.402
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHA @ WAS",
+     "result": "lose",
+     "prob": 0.394
     }
    ]
   },
