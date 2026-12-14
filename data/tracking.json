@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:30:36Z",
+ "updated": "2026-12-14T03:00:45Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 318,
+   "win": 321,
    "lose": 83,
    "void": 9,
-   "real": 79.3,
+   "real": 79.5,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
    "win": 194,
-   "lose": 70,
+   "lose": 72,
    "void": 4,
-   "real": 73.5,
+   "real": 72.9,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 287,
-   "lose": 315,
+   "win": 292,
+   "lose": 316,
    "void": 5,
-   "real": 47.7,
+   "real": 48,
    "est": 47.4
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 662,
+   "n": 668,
    "real": 93.4,
    "est": 91.2
   },
@@ -464,6 +464,72 @@
      "matchup": "HOU @ CHI",
      "result": "win",
      "prob": 0.381
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.759
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAC @ SAS",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAC @ SAS",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.585
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.54
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ SAS",
+     "result": "win",
+     "prob": 0.387
     }
    ]
   },
