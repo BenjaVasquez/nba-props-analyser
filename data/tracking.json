@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:30:34Z",
+ "updated": "2026-12-14T01:00:33Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 312,
-   "lose": 82,
+   "win": 314,
+   "lose": 83,
    "void": 9,
-   "real": 79.2,
+   "real": 79.1,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 190,
+   "win": 192,
    "lose": 70,
    "void": 4,
-   "real": 73.1,
+   "real": 73.3,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 281,
-   "lose": 308,
+   "win": 283,
+   "lose": 312,
    "void": 5,
-   "real": 47.7,
+   "real": 47.6,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 650,
+   "n": 656,
    "real": 93.4,
    "est": 91.2
   },
@@ -314,6 +314,72 @@
      "matchup": "TOR @ OKC",
      "result": "lose",
      "prob": 0.392
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "win",
+     "prob": 0.764
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "lose",
+     "prob": 0.757
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DET @ IND",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "win",
+     "prob": 0.648
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DET @ IND",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "lose",
+     "prob": 0.583
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "lose",
+     "prob": 0.535
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "lose",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ IND",
+     "result": "lose",
+     "prob": 0.375
     }
    ]
   },
