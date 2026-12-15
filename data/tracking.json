@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:00:36Z",
+ "updated": "2026-12-15T03:30:35Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 332,
-   "lose": 87,
+   "win": 333,
+   "lose": 89,
    "void": 9,
-   "real": 79.2,
+   "real": 78.9,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 199,
+   "win": 201,
    "lose": 75,
    "void": 4,
-   "real": 72.6,
+   "real": 72.8,
    "est": 64.3
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 302,
-   "lose": 333,
+   "win": 304,
+   "lose": 338,
    "void": 6,
-   "real": 47.6,
-   "est": 47.5
+   "real": 47.4,
+   "est": 47.4
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 698,
+   "n": 704,
    "real": 93.3,
    "est": 91.2
   },
@@ -410,6 +410,78 @@
      "matchup": "WAS @ BOS",
      "result": "win",
      "prob": 0.386
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "win",
+     "prob": 0.761
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIL @ DAL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.639
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIL @ DAL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.556
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "win",
+     "prob": 0.466
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.452
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ DAL",
+     "result": "lose",
+     "prob": 0.393
     }
    ]
   },
