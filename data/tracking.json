@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:00:37Z",
+ "updated": "2026-12-17T04:30:43Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 377,
+   "win": 380,
    "lose": 107,
    "void": 10,
-   "real": 77.9,
+   "real": 78,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 230,
-   "lose": 85,
+   "win": 231,
+   "lose": 86,
    "void": 5,
-   "real": 73,
+   "real": 72.9,
    "est": 64.3
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 355,
-   "lose": 412,
+   "win": 358,
+   "lose": 414,
    "void": 8,
-   "real": 46.3,
+   "real": 46.4,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 13,
-   "lose": 14,
+   "lose": 15,
    "void": 0,
-   "real": 48.1,
+   "real": 46.4,
    "est": 38.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 817,
-   "real": 93.5,
+   "n": 823,
+   "real": 93.6,
    "est": 91.2
   },
   {
@@ -968,6 +968,72 @@
      "matchup": "SAC @ OKC",
      "result": "win",
      "prob": 0.382
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIL @ HOU",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.649
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "lose",
+     "prob": 0.621
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.465
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "lose",
+     "prob": 0.425
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "MIL @ HOU",
+     "result": "lose",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ HOU",
+     "result": "win",
+     "prob": 0.391
     }
    ]
   },
