@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:00:51Z",
+ "updated": "2026-12-17T02:28:55Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,20 +68,20 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 353,
-   "lose": 97,
+   "win": 357,
+   "lose": 102,
    "void": 9,
-   "real": 78.4,
+   "real": 77.8,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 213,
+   "win": 219,
    "lose": 80,
    "void": 4,
-   "real": 72.7,
-   "est": 64.2
+   "real": 73.2,
+   "est": 64.3
   },
   {
    "name": "Partido · 4 patas",
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 323,
-   "lose": 370,
+   "win": 331,
+   "lose": 381,
    "void": 7,
-   "real": 46.6,
+   "real": 46.5,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 752,
-   "real": 93.5,
+   "n": 770,
+   "real": 93.6,
    "est": 91.2
   },
   {
@@ -162,6 +162,215 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-16",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.766
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAC @ CHA",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.657
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.643
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAC @ CHA",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.61
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.547
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.499
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.47
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAC @ CHA",
+     "result": "lose",
+     "prob": 0.381
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.561
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.535
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.444
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "win",
+     "prob": 0.392
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ DET",
+     "result": "lose",
+     "prob": 0.378
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "win",
+     "prob": 0.757
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "GSW @ IND",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "GSW @ IND",
+     "result": "win",
+     "prob": 0.61
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "lose",
+     "prob": 0.581
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "win",
+     "prob": 0.522
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "lose",
+     "prob": 0.454
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ IND",
+     "result": "lose",
+     "prob": 0.393
+    }
+   ]
+  },
   {
    "day": "2026-12-15",
    "parlays": [
