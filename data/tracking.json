@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:53:07Z",
+ "updated": "2026-12-17T03:00:35Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 360,
+   "win": 363,
    "lose": 105,
    "void": 10,
-   "real": 77.4,
+   "real": 77.6,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 222,
+   "win": 224,
    "lose": 80,
    "void": 5,
-   "real": 73.5,
+   "real": 73.7,
    "est": 64.3
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 340,
-   "lose": 386,
+   "win": 342,
+   "lose": 389,
    "void": 7,
    "real": 46.8,
    "est": 47.5
@@ -123,9 +123,9 @@
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 13,
-   "lose": 13,
+   "lose": 14,
    "void": 0,
-   "real": 50,
+   "real": 48.1,
    "est": 38.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 781,
-   "real": 93.6,
+   "n": 787,
+   "real": 93.5,
    "est": 91.2
   },
   {
@@ -518,6 +518,72 @@
      "matchup": "CLE @ ORL",
      "result": "lose",
      "prob": 0.374
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.747
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.712
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.606
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "lose",
+     "prob": 0.516
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "win",
+     "prob": 0.43
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "SAS @ TOR",
+     "result": "lose",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ TOR",
+     "result": "lose",
+     "prob": 0.39
     }
    ]
   },
