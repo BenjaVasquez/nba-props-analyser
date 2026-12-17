@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:28:55Z",
+ "updated": "2026-12-17T02:30:41Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 357,
-   "lose": 102,
+   "win": 359,
+   "lose": 104,
    "void": 9,
-   "real": 77.8,
+   "real": 77.5,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 219,
+   "win": 221,
    "lose": 80,
    "void": 4,
-   "real": 73.2,
+   "real": 73.4,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 331,
-   "lose": 381,
+   "win": 335,
+   "lose": 384,
    "void": 7,
-   "real": 46.5,
+   "real": 46.6,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 770,
+   "n": 776,
    "real": 93.6,
    "est": 91.2
   },
@@ -368,6 +368,84 @@
      "matchup": "GSW @ IND",
      "result": "lose",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "lose",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.751
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "lose",
+     "prob": 0.658
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.598
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.527
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.472
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "win",
+     "prob": 0.466
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "lose",
+     "prob": 0.387
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ ORL",
+     "result": "lose",
+     "prob": 0.374
     }
    ]
   },
