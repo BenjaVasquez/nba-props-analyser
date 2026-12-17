@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:30:38Z",
+ "updated": "2026-12-17T04:00:37Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 372,
-   "lose": 105,
+   "win": 377,
+   "lose": 107,
    "void": 10,
-   "real": 78,
+   "real": 77.9,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 228,
-   "lose": 83,
+   "win": 230,
+   "lose": 85,
    "void": 5,
-   "real": 73.3,
+   "real": 73,
    "est": 64.3
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 348,
-   "lose": 405,
+   "win": 355,
+   "lose": 412,
    "void": 8,
-   "real": 46.2,
-   "est": 47.4
+   "real": 46.3,
+   "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 805,
-   "real": 93.4,
+   "n": 817,
+   "real": 93.5,
    "est": 91.2
   },
   {
@@ -746,6 +746,156 @@
      "matchup": "UTA @ CHI",
      "result": "lose",
      "prob": 0.383
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.765
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "lose",
+     "prob": 0.708
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.676
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIA @ MEM",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "lose",
+     "prob": 0.618
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.548
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "lose",
+     "prob": 0.476
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "win",
+     "prob": 0.445
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "lose",
+     "prob": 0.437
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIA @ MEM",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.752
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "lose",
+     "prob": 0.751
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ NOP",
+     "result": "lose",
+     "prob": 0.608
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.617
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.606
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "lose",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.458
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ NOP",
+     "result": "win",
+     "prob": 0.391
     },
     {
      "name": "Partido · 2 patas",
