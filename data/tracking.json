@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:00:35Z",
+ "updated": "2026-12-17T03:30:38Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 363,
+   "win": 372,
    "lose": 105,
    "void": 10,
-   "real": 77.6,
+   "real": 78,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 224,
-   "lose": 80,
+   "win": 228,
+   "lose": 83,
    "void": 5,
-   "real": 73.7,
+   "real": 73.3,
    "est": 64.3
   },
   {
@@ -113,11 +113,11 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 342,
-   "lose": 389,
-   "void": 7,
-   "real": 46.8,
-   "est": 47.5
+   "win": 348,
+   "lose": 405,
+   "void": 8,
+   "real": 46.2,
+   "est": 47.4
   },
   {
    "name": "Realista · Partido · 3 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 787,
-   "real": 93.5,
+   "n": 805,
+   "real": 93.4,
    "est": 91.2
   },
   {
@@ -521,6 +521,78 @@
     },
     {
      "name": "Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.758
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.668
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DAL @ BKN",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "lose",
+     "prob": 0.511
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "lose",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "win",
+     "prob": 0.451
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ BKN",
+     "result": "lose",
+     "prob": 0.391
+    },
+    {
+     "name": "Partido · 2 patas",
      "matchup": "SAS @ TOR",
      "result": "win",
      "prob": 0.767
@@ -584,6 +656,168 @@
      "matchup": "SAS @ TOR",
      "result": "lose",
      "prob": 0.39
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ CHI",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "win",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ CHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.539
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.526
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "win",
+     "prob": 0.473
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.439
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "void",
+     "prob": 0.391
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.39
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CHI",
+     "result": "lose",
+     "prob": 0.383
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "win",
+     "prob": 0.765
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAC @ OKC",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAC @ OKC",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "lose",
+     "prob": 0.609
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "lose",
+     "prob": 0.534
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "lose",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "lose",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "lose",
+     "prob": 0.389
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ OKC",
+     "result": "win",
+     "prob": 0.382
     }
    ]
   },
