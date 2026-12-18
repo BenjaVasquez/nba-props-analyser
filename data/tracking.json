@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:00:38Z",
+ "updated": "2026-12-18T02:31:02Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 383,
-   "lose": 107,
+   "win": 385,
+   "lose": 108,
    "void": 10,
-   "real": 78.2,
+   "real": 78.1,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 233,
-   "lose": 86,
+   "win": 234,
+   "lose": 87,
    "void": 5,
-   "real": 73,
+   "real": 72.9,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 362,
-   "lose": 417,
+   "win": 365,
+   "lose": 421,
    "void": 8,
-   "real": 46.5,
+   "real": 46.4,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 829,
-   "real": 93.6,
+   "n": 835,
+   "real": 93.5,
    "est": 91.2
   },
   {
@@ -162,6 +162,83 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-17",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "win",
+     "prob": 0.744
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DAL @ PHI",
+     "result": "lose",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "lose",
+     "prob": 0.648
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DAL @ PHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "win",
+     "prob": 0.603
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "win",
+     "prob": 0.54
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "win",
+     "prob": 0.487
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "lose",
+     "prob": 0.39
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ PHI",
+     "result": "lose",
+     "prob": 0.375
+    }
+   ]
+  },
   {
    "day": "2026-12-16",
    "parlays": [
