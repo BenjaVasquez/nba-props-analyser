@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:14:50Z",
+ "updated": "2026-12-19T02:30:34Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 392,
-   "lose": 108,
+   "win": 394,
+   "lose": 109,
    "void": 10,
-   "real": 78.4,
+   "real": 78.3,
    "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 237,
-   "lose": 88,
+   "win": 238,
+   "lose": 89,
    "void": 5,
-   "real": 72.9,
+   "real": 72.8,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 371,
-   "lose": 428,
+   "win": 373,
+   "lose": 432,
    "void": 8,
-   "real": 46.4,
+   "real": 46.3,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 847,
-   "real": 93.5,
+   "n": 853,
+   "real": 93.3,
    "est": 91.2
   },
   {
@@ -162,6 +162,77 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-18",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "lose",
+     "prob": 0.749
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ CHA",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "win",
+     "prob": 0.642
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ CHA",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "lose",
+     "prob": 0.606
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "lose",
+     "prob": 0.523
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "win",
+     "prob": 0.472
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ CHA",
+     "result": "lose",
+     "prob": 0.386
+    }
+   ]
+  },
   {
    "day": "2026-12-17",
    "parlays": [
