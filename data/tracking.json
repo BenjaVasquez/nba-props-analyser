@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:30:35Z",
+ "updated": "2026-12-20T03:00:38Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 423,
+   "win": 427,
    "lose": 113,
    "void": 10,
-   "real": 78.9,
+   "real": 79.1,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 256,
+   "win": 258,
    "lose": 95,
    "void": 5,
-   "real": 72.9,
+   "real": 73.1,
    "est": 64.3
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 409,
-   "lose": 468,
+   "win": 412,
+   "lose": 472,
    "void": 9,
    "real": 46.6,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 925,
+   "n": 931,
    "real": 93.4,
    "est": 91.2
   },
@@ -248,6 +248,84 @@
      "matchup": "POR @ CHA",
      "result": "lose",
      "prob": 0.384
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.76
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.721
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.676
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.576
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.489
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "lose",
+     "prob": 0.458
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "lose",
+     "prob": 0.441
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ ATL",
+     "result": "lose",
+     "prob": 0.392
     }
    ]
   },
