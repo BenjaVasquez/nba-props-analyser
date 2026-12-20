@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:00:58Z",
+ "updated": "2026-12-20T23:30:34Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 435,
-   "lose": 114,
+   "win": 442,
+   "lose": 115,
    "void": 10,
-   "real": 79.2,
+   "real": 79.4,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 261,
+   "win": 263,
    "lose": 98,
    "void": 5,
-   "real": 72.7,
+   "real": 72.9,
    "est": 64.3
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 32,
+   "win": 33,
    "lose": 11,
    "void": 0,
-   "real": 74.4,
+   "real": 75,
    "est": 61.2
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 422,
-   "lose": 481,
+   "win": 429,
+   "lose": 487,
    "void": 9,
-   "real": 46.7,
+   "real": 46.8,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 14,
-   "lose": 18,
+   "lose": 19,
    "void": 0,
-   "real": 43.8,
+   "real": 42.4,
    "est": 38.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 949,
-   "real": 93.6,
+   "n": 961,
+   "real": 93.7,
    "est": 91.2
   },
   {
@@ -230,6 +230,156 @@
      "matchup": "WAS @ BKN",
      "result": "lose",
      "prob": 0.391
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "lose",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.766
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.701
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "lose",
+     "prob": 0.592
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "lose",
+     "prob": 0.513
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.451
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "win",
+     "prob": 0.408
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "HOU @ TOR",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ TOR",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.746
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.586
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.537
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.472
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "lose",
+     "prob": 0.437
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MEM",
+     "result": "win",
+     "prob": 0.393
     }
    ]
   },
