@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:00:38Z",
+ "updated": "2026-12-20T03:30:39Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 427,
-   "lose": 113,
+   "win": 429,
+   "lose": 114,
    "void": 10,
-   "real": 79.1,
+   "real": 79,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 258,
-   "lose": 95,
+   "win": 259,
+   "lose": 96,
    "void": 5,
-   "real": 73.1,
+   "real": 73,
    "est": 64.3
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 412,
-   "lose": 472,
+   "win": 415,
+   "lose": 476,
    "void": 9,
    "real": 46.6,
    "est": 47.5
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 931,
-   "real": 93.4,
+   "n": 937,
+   "real": 93.5,
    "est": 91.2
   },
   {
@@ -326,6 +326,78 @@
      "matchup": "ORL @ ATL",
      "result": "lose",
      "prob": 0.392
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "win",
+     "prob": 0.756
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CHI @ DAL",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "lose",
+     "prob": 0.673
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CHI @ DAL",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "lose",
+     "prob": 0.583
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "lose",
+     "prob": 0.502
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "lose",
+     "prob": 0.455
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "win",
+     "prob": 0.418
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CHI @ DAL",
+     "result": "win",
+     "prob": 0.395
     }
    ]
   },
