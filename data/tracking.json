@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:30:37Z",
+ "updated": "2026-12-20T05:00:35Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 429,
+   "win": 433,
    "lose": 114,
    "void": 10,
-   "real": 79,
+   "real": 79.2,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 259,
-   "lose": 96,
+   "win": 260,
+   "lose": 97,
    "void": 5,
-   "real": 73,
+   "real": 72.8,
    "est": 64.3
   },
   {
@@ -95,62 +95,62 @@
   {
    "name": "Día · 3 patas",
    "kind": "Día",
-   "win": 105,
-   "lose": 37,
+   "win": 108,
+   "lose": 39,
    "void": 5,
-   "real": 73.9,
-   "est": 67.7
+   "real": 73.5,
+   "est": 67.6
   },
   {
    "name": "Día · 2 patas",
    "kind": "Día",
-   "win": 34,
-   "lose": 7,
+   "win": 38,
+   "lose": 8,
    "void": 2,
-   "real": 82.9,
-   "est": 75.6
+   "real": 82.6,
+   "est": 75.5
   },
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 415,
-   "lose": 476,
+   "win": 419,
+   "lose": 477,
    "void": 9,
-   "real": 46.6,
+   "real": 46.8,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 14,
-   "lose": 17,
+   "lose": 18,
    "void": 0,
-   "real": 45.2,
+   "real": 43.8,
    "est": 38.3
   },
   {
    "name": "Realista · Día · 2 patas",
    "kind": "Día",
-   "win": 55,
-   "lose": 46,
+   "win": 58,
+   "lose": 49,
    "void": 1,
-   "real": 54.5,
-   "est": 56.5
+   "real": 54.2,
+   "est": 56.4
   },
   {
    "name": "Realista · Día · 3 patas",
    "kind": "Día",
-   "win": 29,
-   "lose": 39,
+   "win": 32,
+   "lose": 40,
    "void": 0,
-   "real": 42.6,
+   "real": 44.4,
    "est": 42
   }
  ],
  "legs": [
   {
    "range": "85%+",
-   "n": 937,
+   "n": 943,
    "real": 93.5,
    "est": 91.2
   },
@@ -398,6 +398,198 @@
      "matchup": "CHI @ DAL",
      "result": "win",
      "prob": 0.395
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.76
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.735
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "LAL @ DEN",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.594
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.471
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.448
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "LAL @ DEN",
+     "result": "lose",
+     "prob": 0.392
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "LAL @ DEN",
+     "result": "win",
+     "prob": 0.382
+    },
+    {
+     "name": "Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.766
+    },
+    {
+     "name": "Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.762
+    },
+    {
+     "name": "Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.76
+    },
+    {
+     "name": "Día · 3 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.673
+    },
+    {
+     "name": "Día · 3 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.668
+    },
+    {
+     "name": "Día · 2 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.665
+    },
+    {
+     "name": "Día · 3 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Día · 3 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.61
+    },
+    {
+     "name": "Día · 3 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.605
+    },
+    {
+     "name": "Realista · Día · 2 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.623
+    },
+    {
+     "name": "Realista · Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.613
+    },
+    {
+     "name": "Realista · Día · 2 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.553
+    },
+    {
+     "name": "Realista · Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.514
+    },
+    {
+     "name": "Realista · Día · 3 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Día · 2 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Día · 2 patas",
+     "matchup": "Día",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Día · 3 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Día · 3 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Día · 3 patas",
+     "matchup": "Día",
+     "result": "win",
+     "prob": 0.361
     }
    ]
   },
