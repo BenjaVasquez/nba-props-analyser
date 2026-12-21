@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:01:35Z",
+ "updated": "2026-12-21T03:30:54Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 455,
+   "win": 457,
    "lose": 116,
    "void": 10,
-   "real": 79.7,
+   "real": 79.8,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 269,
+   "win": 270,
    "lose": 99,
    "void": 5,
-   "real": 73.1,
+   "real": 73.2,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 445,
-   "lose": 497,
+   "win": 447,
+   "lose": 499,
    "void": 10,
-   "real": 47.2,
+   "real": 47.3,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 985,
+   "n": 991,
    "real": 93.8,
    "est": 91.2
   },
@@ -668,6 +668,48 @@
      "matchup": "SAS @ NOP",
      "result": "win",
      "prob": 0.391
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ MIL",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ MIL",
+     "result": "win",
+     "prob": 0.761
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "GSW @ MIL",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ MIL",
+     "result": "win",
+     "prob": 0.53
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ MIL",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ MIL",
+     "result": "win",
+     "prob": 0.46
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ MIL",
+     "result": "lose",
+     "prob": 0.394
     }
    ]
   },
