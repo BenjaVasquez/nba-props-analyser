@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:30:57Z",
+ "updated": "2026-12-21T01:36:44Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 445,
+   "win": 449,
    "lose": 115,
    "void": 10,
-   "real": 79.5,
+   "real": 79.6,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 264,
+   "win": 266,
    "lose": 99,
    "void": 5,
-   "real": 72.7,
+   "real": 72.9,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 432,
-   "lose": 490,
-   "void": 9,
-   "real": 46.9,
+   "win": 437,
+   "lose": 492,
+   "void": 10,
+   "real": 47,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 967,
+   "n": 973,
    "real": 93.7,
    "est": 91.2
   },
@@ -380,6 +380,90 @@
      "matchup": "PHX @ MEM",
      "result": "win",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.756
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.67
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.585
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.511
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "win",
+     "prob": 0.454
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ CLE",
+     "result": "void",
+     "prob": 0.394
     },
     {
      "name": "Partido · 2 patas",
