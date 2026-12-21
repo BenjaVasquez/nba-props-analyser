@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:30:34Z",
+ "updated": "2026-12-21T01:30:57Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 442,
+   "win": 445,
    "lose": 115,
    "void": 10,
-   "real": 79.4,
+   "real": 79.5,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 263,
-   "lose": 98,
+   "win": 264,
+   "lose": 99,
    "void": 5,
-   "real": 72.9,
+   "real": 72.7,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 429,
-   "lose": 487,
+   "win": 432,
+   "lose": 490,
    "void": 9,
-   "real": 46.8,
+   "real": 46.9,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 961,
+   "n": 967,
    "real": 93.7,
    "est": 91.2
   },
@@ -380,6 +380,72 @@
      "matchup": "PHX @ MEM",
      "result": "win",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.745
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.736
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAC @ MIA",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.595
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.549
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "lose",
+     "prob": 0.475
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAC @ MIA",
+     "result": "lose",
+     "prob": 0.378
     }
    ]
   },

@@ -1,67 +1,67 @@
 {
- "updated": "2026-12-21T00:30:34Z",
+ "updated": "2026-12-21T01:30:57Z",
  "model": "v3",
  "from": "2026-11-01",
- "games": 297,
+ "games": 298,
  "days": 40,
  "note": "Jugadores que no jugaron se excluyen (en vivo los filtra el reporte de lesionados).",
  "legs": [
   {
    "range": "90%+",
-   "n": 13181,
-   "real": 94.7,
+   "n": 13222,
+   "real": 94.8,
    "est": 92.9
   },
   {
    "range": "85-90%",
-   "n": 17695,
+   "n": 17761,
    "real": 89.6,
    "est": 87.8
   },
   {
    "range": "80-85%",
-   "n": 19482,
+   "n": 19554,
    "real": 84.4,
    "est": 82.6
   },
   {
    "range": "78-80%",
-   "n": 9404,
-   "real": 80.1,
+   "n": 9439,
+   "real": 80.2,
    "est": 79
   }
  ],
  "parlays": [
   {
    "name": "Día · 2 patas",
-   "win": 75,
-   "lose": 22,
+   "win": 74,
+   "lose": 23,
    "void": 0,
-   "real": 77.3,
-   "est": 75.7
+   "real": 76.3,
+   "est": 75.6
   },
   {
    "name": "Día · 3 patas",
-   "win": 226,
-   "lose": 77,
+   "win": 228,
+   "lose": 75,
    "void": 0,
-   "real": 74.6,
-   "est": 67.4
+   "real": 75.2,
+   "est": 67.5
   },
   {
    "name": "Partido · 2 patas",
-   "win": 727,
+   "win": 730,
    "lose": 199,
    "void": 0,
-   "real": 78.5,
+   "real": 78.6,
    "est": 73
   },
   {
    "name": "Partido · 3 patas",
-   "win": 389,
-   "lose": 142,
+   "win": 390,
+   "lose": 143,
    "void": 0,
-   "real": 73.3,
+   "real": 73.2,
    "est": 64.4
   },
   {
@@ -74,26 +74,26 @@
   },
   {
    "name": "Promedio · Día · 2 patas",
-   "win": 67,
+   "win": 66,
    "lose": 134,
    "void": 0,
-   "real": 33.3,
-   "est": 35.3
+   "real": 33,
+   "est": 35.4
   },
   {
    "name": "Promedio · Día · 3 patas",
    "win": 36,
-   "lose": 162,
+   "lose": 163,
    "void": 0,
-   "real": 18.2,
+   "real": 18.1,
    "est": 21.4
   },
   {
    "name": "Promedio · Partido · 2 patas",
    "win": 409,
-   "lose": 976,
+   "lose": 980,
    "void": 0,
-   "real": 29.5,
+   "real": 29.4,
    "est": 30.4
   },
   {
@@ -106,24 +106,24 @@
   },
   {
    "name": "Realista · Día · 2 patas",
-   "win": 135,
-   "lose": 109,
+   "win": 137,
+   "lose": 107,
    "void": 0,
-   "real": 55.3,
+   "real": 56.1,
    "est": 56.3
   },
   {
    "name": "Realista · Día · 3 patas",
-   "win": 61,
-   "lose": 95,
+   "win": 59,
+   "lose": 97,
    "void": 0,
-   "real": 39.1,
+   "real": 37.8,
    "est": 41.8
   },
   {
    "name": "Realista · Partido · 2 patas",
-   "win": 866,
-   "lose": 1001,
+   "win": 869,
+   "lose": 1004,
    "void": 0,
    "real": 46.4,
    "est": 47.6
