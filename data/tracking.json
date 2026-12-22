@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:00:55Z",
+ "updated": "2026-12-22T02:30:37Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 462,
+   "win": 464,
    "lose": 117,
    "void": 10,
-   "real": 79.8,
+   "real": 79.9,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 274,
+   "win": 276,
    "lose": 99,
    "void": 5,
-   "real": 73.5,
+   "real": 73.6,
    "est": 64.3
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 456,
+   "win": 459,
    "lose": 503,
-   "void": 11,
-   "real": 47.5,
+   "void": 12,
+   "real": 47.7,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
-   "win": 14,
+   "win": 15,
    "lose": 19,
    "void": 0,
-   "real": 42.4,
+   "real": 44.1,
    "est": 38.3
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1003,
-   "real": 93.9,
+   "n": 1009,
+   "real": 94,
    "est": 91.2
   },
   {
@@ -162,6 +162,65 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-21",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.755
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.609
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.624
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.477
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NYK @ CLE",
+     "result": "void",
+     "prob": 0.428
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "NYK @ CLE",
+     "result": "win",
+     "prob": 0.371
+    }
+   ]
+  },
   {
    "day": "2026-12-20",
    "parlays": [
