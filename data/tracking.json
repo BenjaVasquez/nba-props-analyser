@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:00:38Z",
+ "updated": "2026-12-22T05:30:35Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 481,
+   "win": 484,
    "lose": 119,
    "void": 10,
-   "real": 80.2,
+   "real": 80.3,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 284,
-   "lose": 104,
+   "win": 285,
+   "lose": 105,
    "void": 5,
-   "real": 73.2,
+   "real": 73.1,
    "est": 64.3
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 476,
-   "lose": 531,
+   "win": 479,
+   "lose": 534,
    "void": 12,
    "real": 47.3,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1051,
+   "n": 1057,
    "real": 94,
    "est": 91.2
   },
@@ -692,6 +692,72 @@
      "matchup": "MIL @ SAS",
      "result": "lose",
      "prob": 0.374
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.759
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.671
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ LAL",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "lose",
+     "prob": 0.62
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.587
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "win",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ LAL",
+     "result": "lose",
+     "prob": 0.394
     }
    ]
   },
