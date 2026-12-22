@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:34:41Z",
+ "updated": "2026-12-22T04:00:46Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 479,
+   "win": 481,
    "lose": 119,
    "void": 10,
-   "real": 80.1,
+   "real": 80.2,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 283,
-   "lose": 102,
+   "win": 284,
+   "lose": 104,
    "void": 5,
-   "real": 73.5,
+   "real": 73.2,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 474,
-   "lose": 526,
+   "win": 476,
+   "lose": 531,
    "void": 12,
-   "real": 47.4,
+   "real": 47.3,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1045,
-   "real": 94.1,
+   "n": 1051,
+   "real": 94,
    "est": 91.2
   },
   {
@@ -500,6 +500,78 @@
      "matchup": "CHI @ MIA",
      "result": "lose",
      "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "win",
+     "prob": 0.764
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ MIN",
+     "result": "win",
+     "prob": 0.668
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.574
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "win",
+     "prob": 0.551
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.52
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "win",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHX @ MIN",
+     "result": "lose",
+     "prob": 0.377
     },
     {
      "name": "Partido · 2 patas",
