@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:30:31Z",
+ "updated": "2026-12-23T04:00:34Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,11 +68,11 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 489,
-   "lose": 120,
+   "win": 492,
+   "lose": 121,
    "void": 10,
    "real": 80.3,
-   "est": 73.4
+   "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
@@ -86,10 +86,10 @@
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 34,
+   "win": 35,
    "lose": 11,
    "void": 0,
-   "real": 75.6,
+   "real": 76.1,
    "est": 61.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 484,
-   "lose": 541,
-   "void": 12,
-   "real": 47.2,
+   "win": 489,
+   "lose": 542,
+   "void": 13,
+   "real": 47.4,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1069,
-   "real": 93.9,
+   "n": 1075,
+   "real": 94,
    "est": 91.2
   },
   {
@@ -230,6 +230,78 @@
      "matchup": "TOR @ WAS",
      "result": "win",
      "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.758
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "lose",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.587
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.528
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "win",
+     "prob": 0.449
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "void",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ OKC",
+     "result": "lose",
+     "prob": 0.38
     }
    ]
   },
