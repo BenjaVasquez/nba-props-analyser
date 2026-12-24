@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:01:25Z",
+ "updated": "2026-12-24T03:18:00Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 502,
-   "lose": 126,
+   "win": 506,
+   "lose": 130,
    "void": 10,
-   "real": 79.9,
+   "real": 79.6,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 296,
+   "win": 302,
    "lose": 108,
    "void": 5,
-   "real": 73.3,
+   "real": 73.7,
    "est": 64.3
   },
   {
@@ -113,20 +113,20 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 505,
-   "lose": 557,
+   "win": 513,
+   "lose": 566,
    "void": 14,
-   "real": 47.6,
+   "real": 47.5,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 15,
-   "lose": 21,
+   "lose": 22,
    "void": 0,
-   "real": 41.7,
-   "est": 38.4
+   "real": 40.5,
+   "est": 38.3
   },
   {
    "name": "Realista · Día · 2 patas",
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1105,
-   "real": 94.1,
+   "n": 1123,
+   "real": 94.2,
    "est": 91.2
   },
   {
@@ -377,6 +377,72 @@
     },
     {
      "name": "Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "lose",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "win",
+     "prob": 0.756
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ BKN",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "lose",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ BKN",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "win",
+     "prob": 0.608
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "win",
+     "prob": 0.544
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "lose",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ BKN",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "SAS @ BKN",
+     "result": "lose",
+     "prob": 0.355
+    },
+    {
+     "name": "Partido · 2 patas",
      "matchup": "CHI @ MIA",
      "result": "lose",
      "prob": 0.768
@@ -452,6 +518,132 @@
      "matchup": "CHI @ MIA",
      "result": "lose",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.618
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.52
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "lose",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "win",
+     "prob": 0.389
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "UTA @ NYK",
+     "result": "lose",
+     "prob": 0.385
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "HOU @ PHI",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "lose",
+     "prob": 0.619
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "HOU @ PHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "lose",
+     "prob": 0.589
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "win",
+     "prob": 0.538
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "win",
+     "prob": 0.497
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "lose",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "HOU @ PHI",
+     "result": "lose",
+     "prob": 0.394
     }
    ]
   },
