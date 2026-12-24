@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:01:03Z",
+ "updated": "2026-12-24T04:30:37Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 517,
-   "lose": 133,
+   "win": 518,
+   "lose": 134,
    "void": 10,
-   "real": 79.5,
+   "real": 79.4,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 306,
-   "lose": 109,
+   "win": 307,
+   "lose": 111,
    "void": 5,
-   "real": 73.7,
+   "real": 73.4,
    "est": 64.4
   },
   {
@@ -114,9 +114,9 @@
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
    "win": 525,
-   "lose": 581,
+   "lose": 588,
    "void": 14,
-   "real": 47.5,
+   "real": 47.2,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1147,
+   "n": 1153,
    "real": 94.3,
    "est": 91.2
   },
@@ -938,6 +938,78 @@
      "matchup": "OKC @ NOP",
      "result": "win",
      "prob": 0.38
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ PHX",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.658
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.585
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.562
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.478
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ PHX",
+     "result": "lose",
+     "prob": 0.388
     }
    ]
   },
