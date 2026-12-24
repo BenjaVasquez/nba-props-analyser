@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:30:41Z",
+ "updated": "2026-12-24T04:01:03Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 511,
-   "lose": 131,
+   "win": 517,
+   "lose": 133,
    "void": 10,
-   "real": 79.6,
+   "real": 79.5,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 304,
+   "win": 306,
    "lose": 109,
    "void": 5,
-   "real": 73.6,
-   "est": 64.3
+   "real": 73.7,
+   "est": 64.4
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 36,
+   "win": 37,
    "lose": 11,
    "void": 0,
-   "real": 76.6,
+   "real": 77.1,
    "est": 61.2
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 519,
-   "lose": 573,
+   "win": 525,
+   "lose": 581,
    "void": 14,
    "real": 47.5,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1135,
+   "n": 1147,
    "real": 94.3,
    "est": 91.2
   },
@@ -728,6 +728,156 @@
      "matchup": "HOU @ PHI",
      "result": "lose",
      "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.75
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "lose",
+     "prob": 0.676
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.595
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "lose",
+     "prob": 0.535
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "lose",
+     "prob": 0.49
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.478
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "lose",
+     "prob": 0.407
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "TOR @ MEM",
+     "result": "win",
+     "prob": 0.391
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.75
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.545
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "lose",
+     "prob": 0.521
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.457
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "win",
+     "prob": 0.417
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIN @ MIL",
+     "result": "lose",
+     "prob": 0.39
     },
     {
      "name": "Partido · 2 patas",
