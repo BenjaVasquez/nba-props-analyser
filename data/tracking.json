@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:00:43Z",
+ "updated": "2026-12-24T02:30:36Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 494,
-   "lose": 121,
+   "win": 498,
+   "lose": 123,
    "void": 10,
-   "real": 80.3,
+   "real": 80.2,
    "est": 73.3
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 289,
+   "win": 293,
    "lose": 107,
    "void": 5,
-   "real": 73,
+   "real": 73.3,
    "est": 64.3
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 492,
-   "lose": 544,
+   "win": 500,
+   "lose": 549,
    "void": 13,
-   "real": 47.5,
+   "real": 47.7,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1081,
-   "real": 94,
+   "n": 1093,
+   "real": 94.1,
    "est": 91.2
   },
   {
@@ -162,6 +162,149 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-23",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "lose",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.704
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.665
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "lose",
+     "prob": 0.583
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "lose",
+     "prob": 0.544
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.471
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.463
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DET @ ATL",
+     "result": "lose",
+     "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.766
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.68
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.596
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.542
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "lose",
+     "prob": 0.39
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ WAS",
+     "result": "win",
+     "prob": 0.375
+    }
+   ]
+  },
   {
    "day": "2026-12-22",
    "parlays": [
