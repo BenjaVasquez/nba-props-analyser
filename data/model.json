@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:00:38Z",
+ "updated": "2026-12-26T17:30:37Z",
  "model": "v3",
  "from": "2026-11-01",
  "games": 337,
@@ -90,10 +90,10 @@
   },
   {
    "name": "Promedio · Partido · 2 patas",
-   "win": 460,
+   "win": 461,
    "lose": 1099,
    "void": 0,
-   "real": 29.5,
+   "real": 29.6,
    "est": 30.4
   },
   {
