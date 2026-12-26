@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:30:35Z",
+ "updated": "2026-12-26T01:00:43Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 524,
+   "win": 526,
    "lose": 140,
    "void": 10,
-   "real": 78.9,
+   "real": 79,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 312,
+   "win": 314,
    "lose": 115,
    "void": 5,
-   "real": 73.1,
+   "real": 73.2,
    "est": 64.4
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 532,
-   "lose": 613,
+   "win": 535,
+   "lose": 616,
    "void": 14,
    "real": 46.5,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1183,
+   "n": 1189,
    "real": 94.1,
    "est": 91.2
   },
@@ -296,6 +296,66 @@
      "matchup": "MIA @ BOS",
      "result": "lose",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.675
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.597
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.545
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "lose",
+     "prob": 0.477
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "PHI @ LAL",
+     "result": "lose",
+     "prob": 0.388
     }
    ]
   },
