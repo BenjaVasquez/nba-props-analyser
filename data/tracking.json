@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:30:38Z",
+ "updated": "2026-12-26T04:00:41Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 526,
-   "lose": 140,
+   "win": 528,
+   "lose": 141,
    "void": 10,
-   "real": 79,
+   "real": 78.9,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 314,
-   "lose": 115,
+   "win": 315,
+   "lose": 116,
    "void": 5,
-   "real": 73.2,
+   "real": 73.1,
    "est": 64.4
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 535,
-   "lose": 616,
+   "win": 538,
+   "lose": 619,
    "void": 14,
    "real": 46.5,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1189,
+   "n": 1195,
    "real": 94.1,
    "est": 91.2
   },
@@ -356,6 +356,72 @@
      "matchup": "PHI @ LAL",
      "result": "lose",
      "prob": 0.388
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "win",
+     "prob": 0.767
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "lose",
+     "prob": 0.753
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ MIN",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ MIN",
+     "result": "lose",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "win",
+     "prob": 0.589
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "lose",
+     "prob": 0.536
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "win",
+     "prob": 0.475
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "lose",
+     "prob": 0.39
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ MIN",
+     "result": "lose",
+     "prob": 0.375
     }
    ]
   },
