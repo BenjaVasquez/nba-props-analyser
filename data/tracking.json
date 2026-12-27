@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:31:37Z",
+ "updated": "2026-12-27T01:58:28Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 537,
-   "lose": 142,
+   "win": 539,
+   "lose": 143,
    "void": 10,
-   "real": 79.1,
+   "real": 79,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 321,
+   "win": 323,
    "lose": 118,
    "void": 5,
-   "real": 73.1,
+   "real": 73.2,
    "est": 64.4
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 547,
-   "lose": 632,
+   "win": 549,
+   "lose": 636,
    "void": 14,
-   "real": 46.4,
+   "real": 46.3,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1219,
+   "n": 1225,
    "real": 94,
    "est": 91.2
   },
@@ -356,6 +356,72 @@
      "matchup": "IND @ UTA",
      "result": "lose",
      "prob": 0.388
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ BKN",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "lose",
+     "prob": 0.667
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ BKN",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "lose",
+     "prob": 0.535
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "win",
+     "prob": 0.479
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ BKN",
+     "result": "lose",
+     "prob": 0.393
     }
    ]
   },
