@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:30:56Z",
+ "updated": "2026-12-27T23:00:41Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 549,
-   "lose": 147,
+   "win": 551,
+   "lose": 148,
    "void": 10,
-   "real": 78.9,
+   "real": 78.8,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 327,
-   "lose": 122,
+   "win": 328,
+   "lose": 123,
    "void": 6,
-   "real": 72.8,
+   "real": 72.7,
    "est": 64.4
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 564,
-   "lose": 649,
+   "win": 568,
+   "lose": 651,
    "void": 15,
-   "real": 46.5,
+   "real": 46.6,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1249,
+   "n": 1255,
    "real": 94.1,
    "est": 91.2
   },
@@ -162,6 +162,77 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-27",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.764
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "lose",
+     "prob": 0.615
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "OKC @ HOU",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.576
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.532
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "win",
+     "prob": 0.465
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "lose",
+     "prob": 0.391
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "OKC @ HOU",
+     "result": "lose",
+     "prob": 0.382
+    }
+   ]
+  },
   {
    "day": "2026-12-26",
    "parlays": [
