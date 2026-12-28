@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:00:42Z",
+ "updated": "2026-12-28T03:30:45Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,16 +68,16 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 570,
-   "lose": 149,
+   "win": 571,
+   "lose": 150,
    "void": 10,
-   "real": 79.3,
-   "est": 73.4
+   "real": 79.2,
+   "est": 73.5
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 338,
+   "win": 339,
    "lose": 124,
    "void": 6,
    "real": 73.2,
@@ -86,10 +86,10 @@
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 38,
+   "win": 39,
    "lose": 12,
    "void": 0,
-   "real": 76,
+   "real": 76.5,
    "est": 61.2
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 589,
-   "lose": 671,
+   "win": 592,
+   "lose": 673,
    "void": 15,
-   "real": 46.7,
+   "real": 46.8,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1297,
+   "n": 1303,
    "real": 94.2,
    "est": 91.2
   },
@@ -674,6 +674,60 @@
      "matchup": "ATL @ SAS",
      "result": "win",
      "prob": 0.39
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "win",
+     "prob": 0.757
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "IND @ DEN",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "IND @ DEN",
+     "result": "win",
+     "prob": 0.609
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "lose",
+     "prob": 0.563
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "lose",
+     "prob": 0.508
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "win",
+     "prob": 0.465
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "IND @ DEN",
+     "result": "win",
+     "prob": 0.391
     }
    ]
   },
