@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:25:57Z",
+ "updated": "2026-12-28T02:31:03Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 567,
+   "win": 570,
    "lose": 149,
    "void": 10,
-   "real": 79.2,
+   "real": 79.3,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 336,
+   "win": 338,
    "lose": 124,
    "void": 6,
-   "real": 73,
+   "real": 73.2,
    "est": 64.4
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 587,
-   "lose": 667,
+   "win": 589,
+   "lose": 671,
    "void": 15,
-   "real": 46.8,
+   "real": 46.7,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1291,
+   "n": 1297,
    "real": 94.2,
    "est": 91.2
   },
@@ -548,6 +548,72 @@
      "matchup": "UTA @ SAC",
      "result": "win",
      "prob": 0.381
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.761
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "lose",
+     "prob": 0.572
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.532
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "lose",
+     "prob": 0.488
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "lose",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "POR @ DET",
+     "result": "lose",
+     "prob": 0.39
     },
     {
      "name": "Partido · 2 patas",
