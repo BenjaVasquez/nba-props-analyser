@@ -1,4 +1,4 @@
-{"season":"2026-27","updated":"2026-12-28T01:08:33Z","games":[
+{"season":"2026-27","updated":"2026-12-28T01:30:24Z","games":[
 {"id":1,"round":1,"date":"2026-10-20T19:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"BOS","hs":121,"as":113,"espn_id":"401909088"},
 {"id":2,"round":1,"date":"2026-10-20T23:00:00Z","venue":"Madison Square Garden","home":"NYK","away":"PHI","hs":100,"as":106,"espn_id":"401909089"},
 {"id":3,"round":1,"date":"2026-10-21T01:30:00Z","venue":"Frost Bank Center","home":"SAS","away":"OKC","hs":104,"as":116,"espn_id":"401909090"},
@@ -442,10 +442,10 @@
 {"id":441,"round":10,"date":"2026-12-27T01:00:00Z","venue":"American Airlines Center","home":"DAL","away":"PHX","hs":117,"as":109,"espn_id":"401910193"},
 {"id":442,"round":10,"date":"2026-12-27T03:30:00Z","venue":"Intuit Dome","home":"LAC","away":"MEM","hs":100,"as":122,"espn_id":"401910194"},
 {"id":443,"round":10,"date":"2026-12-27T20:30:00Z","venue":"Toyota Center","home":"HOU","away":"OKC","hs":102,"as":119,"espn_id":"401910195"},
-{"id":444,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Rocket Arena","home":"CLE","away":"WAS","hs":null,"as":null,"espn_id":"401910196"},
+{"id":444,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Rocket Arena","home":"CLE","away":"WAS","hs":123,"as":104,"espn_id":"401910196"},
 {"id":445,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Kaseya Center","home":"MIA","away":"CHA","hs":null,"as":null,"espn_id":"401910197"},
 {"id":446,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Madison Square Garden","home":"NYK","away":"BKN","hs":null,"as":null,"espn_id":"401910198"},
-{"id":447,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Kia Center","home":"ORL","away":"MIL","hs":null,"as":null,"espn_id":"401910199"},
+{"id":447,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Kia Center","home":"ORL","away":"MIL","hs":113,"as":92,"espn_id":"401910199"},
 {"id":448,"round":10,"date":"2026-12-27T23:00:00Z","venue":"Golden 1 Center","home":"SAC","away":"UTA","hs":null,"as":null,"espn_id":"401910200"},
 {"id":449,"round":10,"date":"2026-12-28T00:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"POR","hs":null,"as":null,"espn_id":"401910201"},
 {"id":450,"round":10,"date":"2026-12-28T00:00:00Z","venue":"Frost Bank Center","home":"SAS","away":"ATL","hs":null,"as":null,"espn_id":"401910202"},
