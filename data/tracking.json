@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:31:03Z",
+ "updated": "2026-12-29T03:27:34Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,17 +68,17 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 578,
-   "lose": 150,
+   "win": 579,
+   "lose": 152,
    "void": 10,
-   "real": 79.4,
+   "real": 79.2,
    "est": 73.5
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 343,
-   "lose": 126,
+   "win": 345,
+   "lose": 127,
    "void": 6,
    "real": 73.1,
    "est": 64.4
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 600,
-   "lose": 682,
+   "win": 602,
+   "lose": 687,
    "void": 15,
-   "real": 46.8,
+   "real": 46.7,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1321,
+   "n": 1327,
    "real": 94.2,
    "est": 91.2
   },
@@ -162,6 +162,89 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-28",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "win",
+     "prob": 0.765
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.672
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ TOR",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ TOR",
+     "result": "win",
+     "prob": 0.579
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.59
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.526
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "win",
+     "prob": 0.46
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.451
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ TOR",
+     "result": "win",
+     "prob": 0.392
+    }
+   ]
+  },
   {
    "day": "2026-12-27",
    "parlays": [
