@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:26:45Z",
+ "updated": "2026-12-29T04:30:44Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,8 +68,8 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 583,
-   "lose": 153,
+   "win": 585,
+   "lose": 154,
    "void": 10,
    "real": 79.2,
    "est": 73.4
@@ -77,10 +77,10 @@
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 347,
-   "lose": 127,
+   "win": 348,
+   "lose": 128,
    "void": 6,
-   "real": 73.2,
+   "real": 73.1,
    "est": 64.4
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 606,
-   "lose": 690,
+   "win": 607,
+   "lose": 693,
    "void": 15,
-   "real": 46.8,
+   "real": 46.7,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 17,
-   "lose": 25,
+   "lose": 26,
    "void": 0,
-   "real": 40.5,
+   "real": 39.5,
    "est": 38.4
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1333,
+   "n": 1339,
    "real": 94.2,
    "est": 91.2
   },
@@ -332,6 +332,66 @@
      "matchup": "CLE @ BOS",
      "result": "win",
      "prob": 0.385
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "win",
+     "prob": 0.763
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "GSW @ PHX",
+     "result": "lose",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "lose",
+     "prob": 0.652
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "GSW @ PHX",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "lose",
+     "prob": 0.583
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "lose",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "lose",
+     "prob": 0.456
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "GSW @ PHX",
+     "result": "win",
+     "prob": 0.427
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "GSW @ PHX",
+     "result": "lose",
+     "prob": 0.348
     }
    ]
   },
