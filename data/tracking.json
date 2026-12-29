@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:30:42Z",
+ "updated": "2026-12-29T04:01:06Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 579,
-   "lose": 152,
+   "win": 583,
+   "lose": 153,
    "void": 10,
    "real": 79.2,
-   "est": 73.5
+   "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 345,
+   "win": 347,
    "lose": 127,
    "void": 6,
-   "real": 73.1,
+   "real": 73.2,
    "est": 64.4
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 602,
-   "lose": 687,
+   "win": 606,
+   "lose": 690,
    "void": 15,
-   "real": 46.7,
+   "real": 46.8,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 17,
-   "lose": 24,
+   "lose": 25,
    "void": 0,
-   "real": 41.5,
+   "real": 40.5,
    "est": 38.4
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1327,
+   "n": 1333,
    "real": 94.2,
    "est": 91.2
   },
@@ -242,6 +242,96 @@
      "matchup": "NOP @ TOR",
      "result": "win",
      "prob": 0.392
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "lose",
+     "prob": 0.751
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.716
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.675
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.608
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "lose",
+     "prob": 0.617
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.555
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "lose",
+     "prob": 0.476
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.459
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "CLE @ BOS",
+     "result": "lose",
+     "prob": 0.395
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "lose",
+     "prob": 0.392
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "CLE @ BOS",
+     "result": "win",
+     "prob": 0.385
     }
    ]
   },
