@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:03:20Z",
+ "updated": "2026-12-30T03:31:03Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,17 +68,17 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 594,
+   "win": 601,
    "lose": 158,
    "void": 10,
-   "real": 79,
+   "real": 79.2,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 354,
-   "lose": 131,
+   "win": 357,
+   "lose": 132,
    "void": 6,
    "real": 73,
    "est": 64.4
@@ -113,20 +113,20 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 623,
-   "lose": 705,
+   "win": 628,
+   "lose": 713,
    "void": 15,
-   "real": 46.9,
+   "real": 46.8,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
-   "win": 17,
+   "win": 18,
    "lose": 26,
    "void": 0,
-   "real": 39.5,
-   "est": 38.4
+   "real": 40.9,
+   "est": 38.3
   },
   {
    "name": "Realista · Día · 2 patas",
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1363,
+   "n": 1375,
    "real": 94.1,
    "est": 91.2
   },
@@ -398,6 +398,156 @@
      "matchup": "LAC @ IND",
      "result": "win",
      "prob": 0.39
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.758
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.695
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.675
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ MEM",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "lose",
+     "prob": 0.585
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "lose",
+     "prob": 0.549
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "lose",
+     "prob": 0.48
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.415
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ MEM",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "SAS @ MEM",
+     "result": "win",
+     "prob": 0.352
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.725
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.673
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "lose",
+     "prob": 0.573
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.5
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.476
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.426
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "MIL @ OKC",
+     "result": "win",
+     "prob": 0.393
     }
    ]
   },
