@@ -1,4 +1,4 @@
-{"season":"2026-27","updated":"2026-12-30T02:00:25Z","games":[
+{"season":"2026-27","updated":"2026-12-30T02:30:24Z","games":[
 {"id":1,"round":1,"date":"2026-10-20T19:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"BOS","hs":121,"as":113,"espn_id":"401909088"},
 {"id":2,"round":1,"date":"2026-10-20T23:00:00Z","venue":"Madison Square Garden","home":"NYK","away":"PHI","hs":100,"as":106,"espn_id":"401909089"},
 {"id":3,"round":1,"date":"2026-10-21T01:30:00Z","venue":"Frost Bank Center","home":"SAS","away":"OKC","hs":104,"as":116,"espn_id":"401909090"},
@@ -458,7 +458,7 @@
 {"id":457,"round":11,"date":"2026-12-29T02:00:00Z","venue":"Mortgage Matchup Center","home":"PHX","away":"GSW","hs":110,"as":107,"espn_id":"401910209"},
 {"id":458,"round":11,"date":"2026-12-29T03:30:00Z","venue":"Ball Arena","home":"DEN","away":"MIN","hs":101,"as":113,"espn_id":"401910210"},
 {"id":459,"round":11,"date":"2026-12-30T00:00:00Z","venue":"State Farm Arena","home":"ATL","away":"CHI","hs":null,"as":null,"espn_id":"401910211"},
-{"id":460,"round":11,"date":"2026-12-30T00:00:00Z","venue":"Spectrum Center","home":"CHA","away":"ORL","hs":null,"as":null,"espn_id":"401910212"},
+{"id":460,"round":11,"date":"2026-12-30T00:00:00Z","venue":"Spectrum Center","home":"CHA","away":"ORL","hs":102,"as":79,"espn_id":"401910212"},
 {"id":461,"round":11,"date":"2026-12-30T00:00:00Z","venue":"Gainbridge Fieldhouse","home":"IND","away":"LAC","hs":null,"as":null,"espn_id":"401910213"},
 {"id":462,"round":11,"date":"2026-12-30T01:00:00Z","venue":"American Airlines Center","home":"DAL","away":"MIA","hs":null,"as":null,"espn_id":"401910214"},
 {"id":463,"round":11,"date":"2026-12-30T01:00:00Z","venue":"FedExForum","home":"MEM","away":"SAS","hs":null,"as":null,"espn_id":"401910215"},

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:00:42Z",
+ "updated": "2026-12-30T02:30:36Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,17 +68,17 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 587,
+   "win": 589,
    "lose": 155,
    "void": 10,
-   "real": 79.1,
-   "est": 73.4
+   "real": 79.2,
+   "est": 73.5
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 348,
-   "lose": 130,
+   "win": 350,
+   "lose": 131,
    "void": 6,
    "real": 72.8,
    "est": 64.4
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 611,
-   "lose": 695,
+   "win": 613,
+   "lose": 700,
    "void": 15,
-   "real": 46.8,
+   "real": 46.7,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1345,
-   "real": 94.1,
+   "n": 1351,
+   "real": 94,
    "est": 91.2
   },
   {
@@ -162,6 +162,83 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-29",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "win",
+     "prob": 0.761
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ORL @ CHA",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ORL @ CHA",
+     "result": "win",
+     "prob": 0.611
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "ORL @ CHA",
+     "result": "lose",
+     "prob": 0.592
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "lose",
+     "prob": 0.562
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "lose",
+     "prob": 0.544
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "lose",
+     "prob": 0.481
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "lose",
+     "prob": 0.4
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "lose",
+     "prob": 0.389
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "ORL @ CHA",
+     "result": "win",
+     "prob": 0.373
+    }
+   ]
+  },
   {
    "day": "2026-12-28",
    "parlays": [
