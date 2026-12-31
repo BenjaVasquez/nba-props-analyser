@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:30:43Z",
+ "updated": "2026-12-31T02:45:04Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 609,
+   "win": 610,
    "lose": 162,
    "void": 10,
    "real": 79,
@@ -77,10 +77,10 @@
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 363,
-   "lose": 134,
+   "win": 364,
+   "lose": 135,
    "void": 6,
-   "real": 73,
+   "real": 72.9,
    "est": 64.4
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 641,
-   "lose": 727,
+   "win": 642,
+   "lose": 731,
    "void": 15,
-   "real": 46.9,
+   "real": 46.8,
    "est": 47.5
   },
   {
@@ -150,8 +150,8 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1399,
-   "real": 94.1,
+   "n": 1405,
+   "real": 94,
    "est": 91.2
   },
   {
@@ -162,6 +162,59 @@
   }
  ],
  "days": [
+  {
+   "day": "2026-12-30",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "NOP @ DET",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ DET",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "NOP @ DET",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ DET",
+     "result": "lose",
+     "prob": 0.571
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ DET",
+     "result": "lose",
+     "prob": 0.503
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ DET",
+     "result": "lose",
+     "prob": 0.481
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ DET",
+     "result": "lose",
+     "prob": 0.472
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "NOP @ DET",
+     "result": "win",
+     "prob": 0.388
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "parlays": [
