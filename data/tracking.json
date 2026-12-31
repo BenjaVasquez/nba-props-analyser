@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:08:50Z",
+ "updated": "2026-12-31T03:30:39Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,28 +68,28 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 610,
-   "lose": 162,
+   "win": 617,
+   "lose": 163,
    "void": 10,
-   "real": 79,
+   "real": 79.1,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 364,
+   "win": 366,
    "lose": 135,
    "void": 6,
-   "real": 72.9,
+   "real": 73.1,
    "est": 64.4
   },
   {
    "name": "Partido · 4 patas",
    "kind": "Partido",
-   "win": 39,
+   "win": 40,
    "lose": 12,
    "void": 0,
-   "real": 76.5,
+   "real": 76.9,
    "est": 61.2
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 642,
-   "lose": 731,
+   "win": 650,
+   "lose": 735,
    "void": 15,
-   "real": 46.8,
+   "real": 46.9,
    "est": 47.5
   },
   {
    "name": "Realista · Partido · 3 patas",
    "kind": "Partido",
    "win": 18,
-   "lose": 26,
+   "lose": 27,
    "void": 0,
-   "real": 40.9,
+   "real": 40,
    "est": 38.3
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1405,
+   "n": 1417,
    "real": 94,
    "est": 91.2
   },
@@ -212,6 +212,150 @@
      "matchup": "NOP @ DET",
      "result": "win",
      "prob": 0.388
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.722
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.607
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.583
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.482
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.47
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.396
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "lose",
+     "prob": 0.394
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "WAS @ TOR",
+     "result": "win",
+     "prob": 0.394
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "lose",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.763
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.678
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.644
+    },
+    {
+     "name": "Partido · 4 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.605
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "lose",
+     "prob": 0.507
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "lose",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.471
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "win",
+     "prob": 0.42
+    },
+    {
+     "name": "Realista · Partido · 3 patas",
+     "matchup": "BOS @ CHI",
+     "result": "lose",
+     "prob": 0.391
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BOS @ CHI",
+     "result": "lose",
+     "prob": 0.391
     }
    ]
   },
