@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:00:54Z",
+ "updated": "2027-01-01T01:30:35Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 636,
-   "lose": 167,
+   "win": 637,
+   "lose": 168,
    "void": 10,
-   "real": 79.2,
+   "real": 79.1,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 380,
+   "win": 382,
    "lose": 137,
    "void": 6,
-   "real": 73.5,
+   "real": 73.6,
    "est": 64.4
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 681,
-   "lose": 754,
+   "win": 685,
+   "lose": 756,
    "void": 15,
    "real": 47.5,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1465,
+   "n": 1471,
    "real": 94.2,
    "est": 91.2
   },
@@ -500,6 +500,66 @@
      "matchup": "DEN @ MIN",
      "result": "lose",
      "prob": 0.392
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "lose",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.744
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.61
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.574
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.521
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "lose",
+     "prob": 0.473
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "win",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "BKN @ SAC",
+     "result": "lose",
+     "prob": 0.382
     }
    ]
   },
