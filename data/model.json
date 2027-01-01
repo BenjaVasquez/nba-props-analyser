@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-31T23:30:38Z",
+ "updated": "2027-01-01T00:00:43Z",
  "model": "v3",
  "from": "2026-11-01",
- "games": 380,
+ "games": 381,
  "days": 50,
  "note": "Jugadores que no jugaron se excluyen (en vivo los filtra el reporte de lesionados).",
  "legs": [
   {
    "range": "90%+",
-   "n": 16849,
+   "n": 16894,
    "real": 94.8,
    "est": 92.9
   },
   {
    "range": "85-90%",
-   "n": 22725,
+   "n": 22789,
    "real": 89.7,
    "est": 87.7
   },
   {
    "range": "80-85%",
-   "n": 24799,
+   "n": 24865,
    "real": 84.5,
    "est": 82.6
   },
   {
    "range": "78-80%",
-   "n": 11891,
+   "n": 11920,
    "real": 80.5,
    "est": 79
   }
@@ -34,34 +34,34 @@
  "parlays": [
   {
    "name": "Día · 2 patas",
-   "win": 88,
+   "win": 86,
    "lose": 31,
    "void": 0,
-   "real": 73.9,
+   "real": 73.5,
    "est": 75.8
   },
   {
    "name": "Día · 3 patas",
-   "win": 283,
+   "win": 285,
    "lose": 98,
    "void": 0,
-   "real": 74.3,
-   "est": 67.4
+   "real": 74.4,
+   "est": 67.5
   },
   {
    "name": "Partido · 2 patas",
-   "win": 912,
+   "win": 914,
    "lose": 251,
    "void": 0,
-   "real": 78.4,
-   "est": 73.1
+   "real": 78.5,
+   "est": 73.2
   },
   {
    "name": "Partido · 3 patas",
-   "win": 505,
+   "win": 507,
    "lose": 179,
    "void": 0,
-   "real": 73.8,
+   "real": 73.9,
    "est": 64.5
   },
   {
@@ -90,8 +90,8 @@
   },
   {
    "name": "Promedio · Partido · 2 patas",
-   "win": 522,
-   "lose": 1225,
+   "win": 524,
+   "lose": 1227,
    "void": 0,
    "real": 29.9,
    "est": 30.4
@@ -106,24 +106,24 @@
   },
   {
    "name": "Realista · Día · 2 patas",
-   "win": 171,
-   "lose": 135,
+   "win": 172,
+   "lose": 134,
    "void": 0,
-   "real": 55.9,
+   "real": 56.2,
    "est": 56.2
   },
   {
    "name": "Realista · Día · 3 patas",
-   "win": 71,
-   "lose": 123,
+   "win": 70,
+   "lose": 124,
    "void": 0,
-   "real": 36.6,
+   "real": 36.1,
    "est": 41.7
   },
   {
    "name": "Realista · Partido · 2 patas",
-   "win": 1121,
-   "lose": 1256,
+   "win": 1124,
+   "lose": 1258,
    "void": 0,
    "real": 47.2,
    "est": 47.6

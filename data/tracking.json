@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:30:38Z",
+ "updated": "2027-01-01T00:00:43Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 634,
+   "win": 636,
    "lose": 167,
    "void": 10,
    "real": 79.2,
@@ -77,10 +77,10 @@
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 378,
+   "win": 380,
    "lose": 137,
    "void": 6,
-   "real": 73.4,
+   "real": 73.5,
    "est": 64.4
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 678,
-   "lose": 752,
+   "win": 681,
+   "lose": 754,
    "void": 15,
-   "real": 47.4,
+   "real": 47.5,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1459,
+   "n": 1465,
    "real": 94.2,
    "est": 91.2
   },
@@ -446,6 +446,60 @@
      "matchup": "ORL @ IND",
      "result": "win",
      "prob": 0.387
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.766
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.681
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.609
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "lose",
+     "prob": 0.537
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.517
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.484
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "win",
+     "prob": 0.456
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DEN @ MIN",
+     "result": "lose",
+     "prob": 0.392
     }
    ]
   },
