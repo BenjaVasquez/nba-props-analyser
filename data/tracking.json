@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:30:34Z",
+ "updated": "2027-01-02T04:00:39Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,19 +68,19 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 651,
+   "win": 653,
    "lose": 172,
    "void": 10,
-   "real": 79.1,
+   "real": 79.2,
    "est": 73.4
   },
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 393,
+   "win": 395,
    "lose": 139,
    "void": 6,
-   "real": 73.9,
+   "real": 74,
    "est": 64.4
   },
   {
@@ -113,8 +113,8 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 707,
-   "lose": 776,
+   "win": 710,
+   "lose": 779,
    "void": 15,
    "real": 47.7,
    "est": 47.5
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1513,
+   "n": 1519,
    "real": 94.2,
    "est": 91.2
   },
@@ -428,6 +428,66 @@
      "matchup": "PHI @ MIL",
      "result": "lose",
      "prob": 0.393
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.768
+    },
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.715
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.679
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.607
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "lose",
+     "prob": 0.612
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.545
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "lose",
+     "prob": 0.458
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "lose",
+     "prob": 0.393
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "DAL @ HOU",
+     "result": "win",
+     "prob": 0.381
     }
    ]
   },

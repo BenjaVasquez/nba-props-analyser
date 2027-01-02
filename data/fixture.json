@@ -1,4 +1,4 @@
-{"season":"2026-27","updated":"2027-01-02T03:30:20Z","games":[
+{"season":"2026-27","updated":"2027-01-02T04:00:24Z","games":[
 {"id":1,"round":1,"date":"2026-10-20T19:00:00Z","venue":"Little Caesars Arena","home":"DET","away":"BOS","hs":121,"as":113,"espn_id":"401909088"},
 {"id":2,"round":1,"date":"2026-10-20T23:00:00Z","venue":"Madison Square Garden","home":"NYK","away":"PHI","hs":100,"as":106,"espn_id":"401909089"},
 {"id":3,"round":1,"date":"2026-10-21T01:30:00Z","venue":"Frost Bank Center","home":"SAS","away":"OKC","hs":104,"as":116,"espn_id":"401909090"},
@@ -485,7 +485,7 @@
 {"id":484,"round":11,"date":"2027-01-02T00:30:00Z","venue":"Little Caesars Arena","home":"DET","away":"ORL","hs":119,"as":104,"espn_id":"401910236"},
 {"id":485,"round":11,"date":"2027-01-02T00:30:00Z","venue":"Scotiabank Arena","home":"TOR","away":"LAC","hs":130,"as":95,"espn_id":"401910237"},
 {"id":486,"round":11,"date":"2027-01-02T01:00:00Z","venue":"Fiserv Forum","home":"MIL","away":"PHI","hs":101,"as":113,"espn_id":"401910238"},
-{"id":487,"round":11,"date":"2027-01-02T01:30:00Z","venue":"Toyota Center","home":"HOU","away":"DAL","hs":null,"as":null,"espn_id":"401910239"},
+{"id":487,"round":11,"date":"2027-01-02T01:30:00Z","venue":"Toyota Center","home":"HOU","away":"DAL","hs":104,"as":114,"espn_id":"401910239"},
 {"id":488,"round":11,"date":"2027-01-02T02:30:00Z","venue":"Delta Center","home":"UTA","away":"BOS","hs":null,"as":null,"espn_id":"401910240"},
 {"id":489,"round":11,"date":"2027-01-02T18:00:00Z","venue":"Spectrum Center","home":"CHA","away":"CLE","hs":null,"as":null},
 {"id":490,"round":11,"date":"2027-01-02T22:00:00Z","venue":"Ball Arena","home":"DEN","away":"NYK","hs":null,"as":null},
