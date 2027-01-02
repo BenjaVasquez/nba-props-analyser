@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:00:41Z",
+ "updated": "2027-01-02T00:30:38Z",
  "since": "2026-11-19",
  "parlays": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "Partido · 2 patas",
    "kind": "Partido",
-   "win": 643,
+   "win": 644,
    "lose": 169,
    "void": 10,
    "real": 79.2,
@@ -77,10 +77,10 @@
   {
    "name": "Partido · 3 patas",
    "kind": "Partido",
-   "win": 387,
+   "win": 388,
    "lose": 138,
    "void": 6,
-   "real": 73.7,
+   "real": 73.8,
    "est": 64.4
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "Realista · Partido · 2 patas",
    "kind": "Partido",
-   "win": 694,
-   "lose": 763,
+   "win": 697,
+   "lose": 765,
    "void": 15,
-   "real": 47.6,
+   "real": 47.7,
    "est": 47.5
   },
   {
@@ -150,7 +150,7 @@
  "legs": [
   {
    "range": "85%+",
-   "n": 1489,
+   "n": 1495,
    "real": 94.2,
    "est": 91.2
   },
@@ -162,6 +162,53 @@
   }
  ],
  "days": [
+  {
+   "day": "2027-01-01",
+   "parlays": [
+    {
+     "name": "Partido · 2 patas",
+     "matchup": "SAS @ WAS",
+     "result": "win",
+     "prob": 0.769
+    },
+    {
+     "name": "Partido · 3 patas",
+     "matchup": "SAS @ WAS",
+     "result": "win",
+     "prob": 0.682
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ WAS",
+     "result": "lose",
+     "prob": 0.603
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ WAS",
+     "result": "win",
+     "prob": 0.533
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ WAS",
+     "result": "lose",
+     "prob": 0.483
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ WAS",
+     "result": "win",
+     "prob": 0.463
+    },
+    {
+     "name": "Realista · Partido · 2 patas",
+     "matchup": "SAS @ WAS",
+     "result": "win",
+     "prob": 0.391
+    }
+   ]
+  },
   {
    "day": "2026-12-31",
    "parlays": [
